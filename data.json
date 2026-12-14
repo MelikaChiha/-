@@ -1,0 +1,49 @@
+{
+ "site": {
+  "title": "الحقيبة البيداغوجية للسنة التحضيرية",
+  "tagline": "افتح حقيبتك واختر دفترك",
+  "adminUrl": "admin/"
+ },
+ "notebooks": [
+  {
+   "id": "nb1",
+   "title": "الاستقبال",
+   "color": "#ff2e93",
+   "icon": "star",
+   "sections": [
+    {
+     "title": "فترة الاستقبال",
+     "items": []
+    },
+    {
+     "title": "الفضاءات",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "nb2",
+   "title": "المشاريع",
+   "color": "#ff6a13",
+   "icon": "pencil",
+   "sections": [
+    {
+     "title": "القسم الأول",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "nb3",
+   "title": "ملاحق",
+   "color": "#19c23c",
+   "icon": "heart",
+   "sections": [
+    {
+     "title": "القسم الأول",
+     "items": []
+    }
+   ]
+  }
+ ]
+}
