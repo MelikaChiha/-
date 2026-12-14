@@ -594,7 +594,13 @@
    "sections": [
     {
      "title": "القسم الأول",
-     "items": []
+     "items": [
+      {
+       "type": "pdf",
+       "title": "منهاج 25",
+       "url": "uploads/1797276371325-25.pdf"
+      }
+     ]
     }
    ]
   }
