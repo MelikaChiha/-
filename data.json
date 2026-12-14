@@ -108,13 +108,18 @@
       },
       {
        "type": "pdf",
-       "title": "شبكة تقييم مشروع ١",
+       "title": "شبكة تقييم مشروع",
        "url": "uploads/1797275034265-pdf.pdf"
       },
       {
        "type": "pdf",
        "title": "تقييم المدرس",
        "url": "uploads/1797275235835-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "تقييم القسم",
+       "url": "uploads/1797275274429-pdf.pdf"
       }
      ]
     },
