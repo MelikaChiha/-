@@ -12,11 +12,26 @@
    "icon": "star",
    "sections": [
     {
-     "title": "فترة الاستقبال",
-     "items": []
+     "title": "test aywa ",
+     "items": [
+      {
+       "type": "image",
+       "title": "7078c3a0-4098-4844-a0cb-72d946b147f8",
+       "url": "uploads/1797257360593-7078c3a0-4098-4844-a0cb-72d946.jpg"
+      },
+      {
+       "type": "image",
+       "title": "pngtree-teacher-bag-isolated-on-brown-png-image_13148414",
+       "url": "uploads/1797257523410-pngtree-teacher-bag-isolated-o.png"
+      }
+     ]
     },
     {
      "title": "الفضاءات",
+     "items": []
+    },
+    {
+     "title": "قسم جديد",
      "items": []
     }
    ]
