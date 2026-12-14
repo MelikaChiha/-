@@ -12,12 +12,26 @@
    "icon": "star",
    "sections": [
     {
-     "title": "فترة الاستقبال",
+     "title": "قسم جديد",
+     "items": []
+    },
+    {
+     "title": "الاستقبال المطمئن",
+     "items": []
+    },
+    {
+     "title": "الحقيبة البيداغوجية",
      "items": []
     },
     {
      "title": "الفضاءات",
-     "items": []
+     "items": [
+      {
+       "type": "image",
+       "title": "b0ec5a8a-8b7f-4d28-b15b-0fc22989fba7",
+       "url": "uploads/1797258506384-b0ec5a8a-8b7f-4d28-b15b-0fc229.jpg"
+      }
+     ]
     }
    ]
   },
@@ -28,7 +42,36 @@
    "icon": "pencil",
    "sections": [
     {
-     "title": "القسم الأول",
+     "title": "المشروع 1: نهاري في عائلتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260519013-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260587198-pdf.pdf"
+      }
+     ]
+    },
+    {
+     "title": "المشروع 2: مدرستي الجميلة",
+     "items": [
+      {
+       "type": "image",
+       "title": "1e1eb7aa-9d50-490c-8de8-9007ab2f78ef",
+       "url": "uploads/1797258535506-1e1eb7aa-9d50-490c-8de8-9007ab.jpg"
+      }
+     ]
+    },
+    {
+     "title": "المشروع 3: جسمي مسؤوليتي",
+     "items": []
+    },
+    {
+     "title": "",
      "items": []
     }
    ]
