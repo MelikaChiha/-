@@ -88,6 +88,11 @@
        "type": "pdf",
        "title": "الكفايات والمجالات",
        "url": "uploads/1797278947009-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "الشمول",
+       "url": "uploads/1797282245686-video.mp4"
       }
      ]
     },
@@ -688,7 +693,7 @@
    "icon": "heart",
    "sections": [
     {
-     "title": "القسم الأول",
+     "title": "وثائق رقمية",
      "items": [
       {
        "type": "pdf",
@@ -711,6 +716,14 @@
        "url": "uploads/1797277917087-pdf.pdf"
       }
      ]
+    },
+    {
+     "title": "مواقع ",
+     "items": []
+    },
+    {
+     "title": "قسم جديد",
+     "items": []
     }
    ]
   }
