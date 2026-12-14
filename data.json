@@ -60,9 +60,14 @@
      "title": "المشروع 2: مدرستي الجميلة",
      "items": [
       {
-       "type": "image",
-       "title": "1e1eb7aa-9d50-490c-8de8-9007ab2f78ef",
-       "url": "uploads/1797258535506-1e1eb7aa-9d50-490c-8de8-9007ab.jpg"
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260910306-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260955496-pdf.pdf"
       }
      ]
     },
