@@ -12,7 +12,7 @@
    "icon": "star",
    "sections": [
     {
-     "title": "تقديم",
+     "title": "التقديم",
      "items": [
       {
        "type": "video",
@@ -197,6 +197,10 @@
      ]
     },
     {
+     "title": "التربية الدامجة",
+     "items": []
+    },
+    {
      "title": "التقييم",
      "items": [
       {
@@ -255,6 +259,10 @@
        "url": "uploads/1797275316808-Capturedcran2026-12-14140732.png"
       }
      ]
+    },
+    {
+     "title": "قسم جديد",
+     "items": []
     }
    ]
   },
