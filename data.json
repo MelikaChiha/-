@@ -12,27 +12,22 @@
    "icon": "star",
    "sections": [
     {
-     "title": "test aywa ",
-     "items": [
-      {
-       "type": "image",
-       "title": "7078c3a0-4098-4844-a0cb-72d946b147f8",
-       "url": "uploads/1797257360593-7078c3a0-4098-4844-a0cb-72d946.jpg"
-      },
-      {
-       "type": "image",
-       "title": "pngtree-teacher-bag-isolated-on-brown-png-image_13148414",
-       "url": "uploads/1797257523410-pngtree-teacher-bag-isolated-o.png"
-      }
-     ]
-    },
-    {
      "title": "الفضاءات",
      "items": []
     },
     {
      "title": "قسم جديد",
      "items": []
+    },
+    {
+     "title": "قسم جديد",
+     "items": [
+      {
+       "type": "image",
+       "title": "b0ec5a8a-8b7f-4d28-b15b-0fc22989fba7",
+       "url": "uploads/1797258506384-b0ec5a8a-8b7f-4d28-b15b-0fc229.jpg"
+      }
+     ]
     }
    ]
   },
@@ -45,6 +40,16 @@
     {
      "title": "القسم الأول",
      "items": []
+    },
+    {
+     "title": "قسم جديد",
+     "items": [
+      {
+       "type": "image",
+       "title": "1e1eb7aa-9d50-490c-8de8-9007ab2f78ef",
+       "url": "uploads/1797258535506-1e1eb7aa-9d50-490c-8de8-9007ab.jpg"
+      }
+     ]
     }
    ]
   },
