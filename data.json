@@ -536,7 +536,7 @@
               "url": "uploads/1797271038027-pdf.pdf"
             }
           ],
-          "doorId": "door1"
+          "doorId": "door2"
         },
         {
           "title": "المشروع 5: صحتي و نمائي في غذائي",
@@ -720,7 +720,7 @@
               "url": "uploads/1797271574423-pdf.pdf"
             }
           ],
-          "doorId": "door2"
+          "doorId": "door3"
         },
         {
           "title": "المشروع 9: لبسة أجدادي تراث بلادي",
@@ -751,7 +751,7 @@
               "url": "uploads/1797271975196-pdf.pdf"
             }
           ],
-          "doorId": "door2"
+          "doorId": "door3"
         },
         {
           "title": "المشروع 10 : علم بلادي  رمز أجدادي",
@@ -854,7 +854,7 @@
               "url": "uploads/1797272308772-pdf.pdf"
             }
           ],
-          "doorId": "door3"
+          "doorId": "door4"
         },
         {
           "title": "المشروع 13: رحلة في العالم",
@@ -885,7 +885,7 @@
               "url": "uploads/1797272400179-pdf.pdf"
             }
           ],
-          "doorId": "door3"
+          "doorId": "door4"
         },
         {
           "title": "المشروع 14: فرحتي في عائلتي",
@@ -916,7 +916,7 @@
               "url": "uploads/1797272493992-pdf.pdf"
             }
           ],
-          "doorId": "door3"
+          "doorId": "door4"
         }
       ],
       "doors": [
@@ -931,6 +931,10 @@
         {
           "id": "door3",
           "title": "الباب الثالث"
+        },
+        {
+          "id": "door4",
+          "title": "الباب الرابع"
         }
       ]
     },
@@ -979,7 +983,7 @@
       "id": "nb4",
       "title": "نماذج",
       "color": "#7b61c9",
-      "icon": "music",
+      "icon": "book",
       "sections": [
         {
           "title": "نماذج",
