@@ -379,207 +379,6 @@
    "icon": "puzzle",
    "sections": [
     {
-     "title": "المشاريع",
-     "items": [
-      {
-       "type": "image",
-       "title": "Capture d’écran 2026-12-14 à 9.02.17 PM",
-       "url": "uploads/1797279042707-Capturedecran2026-12-14a90217P.png"
-      },
-      {
-       "type": "pdf",
-       "title": "توزيع مكونات ثلاثي",
-       "url": "uploads/1797447593601-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "الثلاثي الثاني",
-       "url": "uploads/1797447608585-pdf.pdf"
-      }
-     ],
-     "doorId": "door1"
-    },
-    {
-     "title": "المشروع 1:   نهاري في عائلتي",
-     "items": [
-      {
-       "type": "pdf",
-       "title": " خطاطة مشروع نهاري في عائلتي",
-       "url": "uploads/1797286929802-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797260519013-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797260587198-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي",
-       "url": "uploads/1797261184977-1.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي ",
-       "url": "uploads/1797269953070-1.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797261231367-1.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة العمل اليومي 1:1",
-       "url": "uploads/1797287633888-11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة العمل اليومي 2:1",
-       "url": "uploads/1797287649031-21.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "شبكة تقييم  مشروع نهاري",
-       "url": "uploads/1797287758761-pdf.pdf"
-      },
-      {
-       "type": "image",
-       "title": "ملحق النفسي الاج : انشودة",
-       "url": "uploads/1797287987464-Capturedecran2026-12-14a113927.png"
-      }
-     ],
-     "doorId": "door1"
-    },
-    {
-     "title": "المشروع 2: مدرستي الجميلة",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797260910306-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797260955496-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797267834222-2.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي ",
-       "url": "uploads/1797267824061-2.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "الحسي الحركي",
-       "url": "uploads/1797270240332-madrasatijamila.pdf"
-      }
-     ],
-     "doorId": "door1"
-    },
-    {
-     "title": "المشروع 3: جسمي مسؤوليتي",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797262297242-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797262347337-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797269765907-3.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي",
-       "url": "uploads/1797269787727-3.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي",
-       "url": "uploads/1797269817209-jismimas2ouliyati.pdf"
-      }
-     ],
-     "doorId": "door1"
-    },
-    {
-     "title": "المشروع 4: أريد أن أكون",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي ",
-       "url": "uploads/1797268185651-anakn.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي",
-       "url": "uploads/1797268220877-4.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة ",
-       "url": "uploads/1797268263946-4.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797271009468-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797271038027-pdf.pdf"
-      }
-     ],
-     "doorId": "door2"
-    },
-    {
-     "title": "المشروع 5: صحتي و نمائي في غذائي",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797268292688-5.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي",
-       "url": "uploads/1797268319333-5.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي ",
-       "url": "uploads/1797268366257-sahati5.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797271094945-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797271155725-pdf.pdf"
-      }
-     ],
-     "doorId": "door2"
-    },
-    {
      "title": "المشروع 6: الأماكن من حولنا",
      "items": [
       {
@@ -658,7 +457,7 @@
        "url": "uploads/1797417194843-image.webp"
       }
      ],
-     "doorId": "door2"
+     "doorId": "door3"
     },
     {
      "title": "المشروع 7: وسيلتي في التنقل",
@@ -697,6 +496,207 @@
        "type": "pdf",
        "title": "المخططات_اليومية_الاسبوع_الاول_وسيلتي_في_التنقل",
        "url": "uploads/1797359343599-______.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
+     "title": "المشروع 1:   نهاري في عائلتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": " خطاطة مشروع نهاري في عائلتي",
+       "url": "uploads/1797286929802-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260519013-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260587198-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797261184977-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269953070-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797261231367-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة العمل اليومي 1:1",
+       "url": "uploads/1797287633888-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة العمل اليومي 2:1",
+       "url": "uploads/1797287649031-21.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكة تقييم  مشروع نهاري",
+       "url": "uploads/1797287758761-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "ملحق النفسي الاج : انشودة",
+       "url": "uploads/1797287987464-Capturedecran2026-12-14a113927.png"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 2: مدرستي الجميلة",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260910306-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260955496-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797267834222-2.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797267824061-2.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "الحسي الحركي",
+       "url": "uploads/1797270240332-madrasatijamila.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 3: جسمي مسؤوليتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797262297242-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797262347337-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269765907-3.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269787727-3.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269817209-jismimas2ouliyati.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشاريع",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 9.02.17 PM",
+       "url": "uploads/1797279042707-Capturedecran2026-12-14a90217P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "توزيع مكونات ثلاثي",
+       "url": "uploads/1797447593601-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "الثلاثي الثاني",
+       "url": "uploads/1797447608585-pdf.pdf"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 4: أريد أن أكون",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي ",
+       "url": "uploads/1797268185651-anakn.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797268220877-4.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة ",
+       "url": "uploads/1797268263946-4.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271009468-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271038027-pdf.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 5: صحتي و نمائي في غذائي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797268292688-5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797268319333-5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي ",
+       "url": "uploads/1797268366257-sahati5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271094945-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271155725-pdf.pdf"
       }
      ],
      "doorId": "door2"
@@ -795,47 +795,6 @@
      "doorId": "door3"
     },
     {
-     "title": "المشروع 11: آداب الطريق خير رفيق",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي",
-       "url": "uploads/1797269440463-adtarik11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي ",
-       "url": "uploads/1797269452773-11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797269478838-11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "مجال النفسي الاجتماعي",
-       "url": "uploads/1797272147233-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797272206878-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة عمل يومي 1",
-       "url": "uploads/1797371352681-1.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة عمل يومي 2",
-       "url": "uploads/1797371363289-2.pdf"
-      }
-     ],
-     "doorId": "door3"
-    },
-    {
      "title": "المشروع 12: رحلة في بلادي",
      "items": [
       {
@@ -927,6 +886,47 @@
       }
      ],
      "doorId": "door4"
+    },
+    {
+     "title": "المشروع 11: آداب الطريق خير رفيق",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269440463-adtarik11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269452773-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269478838-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "مجال النفسي الاجتماعي",
+       "url": "uploads/1797272147233-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272206878-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 1",
+       "url": "uploads/1797371352681-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 2",
+       "url": "uploads/1797371363289-2.pdf"
+      }
+     ],
+     "doorId": "door3"
     }
    ],
    "doors": [
@@ -996,7 +996,7 @@
    "icon": "book",
    "sections": [
     {
-     "title": "نماذج",
+     "title": "نماذج ",
      "items": []
     }
    ]
