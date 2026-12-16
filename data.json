@@ -1,991 +1,995 @@
 {
-  "site": {
-    "title": "الحقيبة البيداغوجية للسنة التحضيرية",
-    "tagline": "افتح حقيبتك واختر دفترك",
-    "adminUrl": "admin/"
-  },
-  "notebooks": [
+ "site": {
+  "title": "الحقيبة البيداغوجية للسنة التحضيرية",
+  "tagline": "افتح حقيبتك واختر دفترك",
+  "adminUrl": "admin/"
+ },
+ "notebooks": [
+  {
+   "id": "nb1",
+   "title": "الاستقبال",
+   "color": "#ff2e93",
+   "icon": "handshake",
+   "sections": [
     {
-      "id": "nb1",
-      "title": "الاستقبال",
-      "color": "#ff2e93",
-      "icon": "handshake",
-      "sections": [
-        {
-          "title": "التقديم",
-          "items": [
-            {
-              "type": "video",
-              "title": "الحقيبة البيداغوجية للسنة التحضيرية",
-              "url": "uploads/1797276613450-video.mp4"
-            },
-            {
-              "type": "image",
-              "title": "توحيد العمل",
-              "url": "uploads/1797355955169-5bd8d3b2-0175-499b-9ebe-7aa88f.webp"
-            },
-            {
-              "type": "image",
-              "title": "مُدرّس/ طفل",
-              "url": "uploads/1797327420655-image.webp"
-            },
-            {
-              "type": "video",
-              "title": "الحقيبة البيداغوجي  للسنة التحضيرية",
-              "url": "uploads/1797357618847-video.mp4"
-            },
-            {
-              "type": "video",
-              "title": "كيفاش_الطفولة_المبكرة_تبني_مستقبل_الصغير_في_تونس؟",
-              "url": "uploads/1797414949023-_______.mp4"
-            }
-          ]
-        },
-        {
-          "title": "الحقيبة البيداغوجية",
-          "items": [
-            {
-              "type": "image",
-              "title": "الحقيبة_البيداغوجية_للسنة_التحضيرية",
-              "url": "uploads/1797276710017-___.png"
-            },
-            {
-              "type": "video",
-              "title": "الحقيبة البيداغوجية",
-              "url": "uploads/1797277110457-video.mp4"
-            },
-            {
-              "type": "video",
-              "title": "أسرار_التعامل_مع_الحقيبة_البيداغوجية_للسنة_التحضيرية",
-              "url": "uploads/1797281155959-______.mp4"
-            },
-            {
-              "type": "pdf",
-              "title": "حين_يبدأ_التخطيط_من_الطفل",
-              "url": "uploads/1797357650650-____.pdf"
-            }
-          ]
-        },
-        {
-          "title": "الاستقبال المطمئن",
-          "items": [
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 8.59.05 PM",
-              "url": "uploads/1797278390863-Capturedecran2026-12-14a85905P.png"
-            },
-            {
-              "type": "pdf",
-              "title": "الاستقبال المطمئن",
-              "url": "uploads/1797266736750-reception.pdf"
-            },
-            {
-              "type": "image",
-              "title": "فترة الاستقبال المطمئن :سبتمبر",
-              "url": "uploads/1797286539723-image.jpeg"
-            },
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 11.11.00 PM",
-              "url": "uploads/1797286529284-Capturedecran2026-12-14a111100.png"
-            },
-            {
-              "type": "video",
-              "title": "شنوة_سر_الاستقبال_المطمئن_في_التحضيري؟",
-              "url": "uploads/1797288515335-_____.mp4"
-            }
-          ]
-        },
-        {
-          "title": "الفضاءات",
-          "items": [
-            {
-              "type": "video",
-              "title": "فضاء قسم السنة التحضيرية",
-              "url": "uploads/1797327754449-video.mp4"
-            },
-            {
-              "type": "pdf",
-              "title": "الفضاءات : القسم النظري  ",
-              "url": "uploads/1797266977915-lespacepages68-72.pdf"
-            },
-            {
-              "type": "video",
-              "title": "الفضاء",
-              "url": "uploads/1797263512171-video.mp4"
-            },
-            {
-              "type": "pdf",
-              "title": "شبكة تقييم الفضاء  ",
-              "url": "uploads/1797266890584-lespacepage80.pdf"
-            }
-          ]
-        },
-        {
-          "title": "المجالات",
-          "items": [
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 9.20.31 PM",
-              "url": "uploads/1797279649455-Capturedecran2026-12-14a92031P.png"
-            },
-            {
-              "type": "pdf",
-              "title": "الكفايات والمجالات",
-              "url": "uploads/1797278947009-pdf.pdf"
-            },
-            {
-              "type": "video",
-              "title": "الشمول",
-              "url": "uploads/1797282245686-video.mp4"
-            },
-            {
-              "type": "video",
-              "title": "المجال اللغوي والمقاربات المعتمدة",
-              "url": "uploads/1797322645711-video.mp4"
-            },
-            {
-              "type": "image",
-              "title": "التخطيط والاعداد",
-              "url": "uploads/1797327812343-image.jpg"
-            }
-          ]
-        },
-        {
-          "title": "التخطيط والاعداد",
-          "items": [
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 8.59.05 PM",
-              "url": "uploads/1797278416446-Capturedecran2026-12-14a85905P.png"
-            },
-            {
-              "type": "pdf",
-              "title": "توزيعية المشاريع",
-              "url": "uploads/1797275784487-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التدرج السنوي \"نفسي اجتماعي\"",
-              "url": "uploads/1797274510616-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التدرج السنوي \"معرفي\"",
-              "url": "uploads/1797275661027-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التدرج السنوي \"حس حركي\"",
-              "url": "uploads/1797275677139-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التدرج السنوي \"اللغوي\"",
-              "url": "uploads/1797275711615-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "1_المجال_الحسي_الحركي",
-              "url": "uploads/1797276836541-1___.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "2_المجال_اللغوي",
-              "url": "uploads/1797276859148-2__.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "3_المجال المعرفي_الرياضي_المنطقي",
-              "url": "uploads/1797276878811-3____.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "3_المجال المعرفي_الإيقاظي_العلمي",
-              "url": "uploads/1797276906179-4____.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "3_المجال المعرفي_التكنولوجي",
-              "url": "uploads/1797276931093-5___.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "4_المجال_النفسي_الاجتماعي",
-              "url": "uploads/1797276953921-6___.pdf"
-            },
-            {
-              "type": "image",
-              "title": "التخطيط والاعداد",
-              "url": "uploads/1797327789874-image.jpg"
-            }
-          ]
-        },
-        {
-          "title": "دفتر اعداد الدروس",
-          "items": [
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 9.02.10 PM",
-              "url": "uploads/1797278590790-Capturedecran2026-12-14a90210P.png"
-            },
-            {
-              "type": "pdf",
-              "title": "دفتر اعداد",
-              "url": "uploads/1797278638470-pdf.pdf"
-            },
-            {
-              "type": "image",
-              "title": "نموذج اول لدفتر",
-              "url": "uploads/1797278803320-image.png"
-            },
-            {
-              "type": "image",
-              "title": "نموذج ثاني",
-              "url": "uploads/1797278812070-image.png"
-            }
-          ]
-        },
-        {
-          "title": "التربية الدامجة",
-          "items": [
-            {
-              "type": "image",
-              "title": "التربية الدامجة ",
-              "url": "uploads/1797289670763-image.png"
-            },
-            {
-              "type": "image",
-              "title": "المقاربات المعتمدة",
-              "url": "uploads/1797289600768-Capturedecran2026-12-15a120319.png"
-            },
-            {
-              "type": "image",
-              "title": "المقاربة اللعبية والتربية الدامجة",
-              "url": "uploads/1797289548742-Capturedecran2026-12-15a120310.png"
-            },
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-15 à 12.03.33 AM",
-              "url": "uploads/1797289634418-Capturedecran2026-12-15a120333.png"
-            },
-            {
-              "type": "image",
-              "title": "Sans titre",
-              "url": "uploads/1797289704733-Sanstitre.png"
-            },
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-15 à 9.11.24 AM",
-              "url": "uploads/1797322574836-Capturedecran2026-12-15a91124A.png"
-            },
-            {
-              "type": "video",
-              "title": "كيفاش_نستثمرو_فرط_الحركة_عند_الصغار؟",
-              "url": "uploads/1797415750594-_____.mp4"
-            }
-          ]
-        },
-        {
-          "title": "التقييم",
-          "items": [
-            {
-              "type": "video",
-              "title": "التقييم في السنة التحضيرية",
-              "url": "uploads/1797273558452-video.mp4"
-            },
-            {
-              "type": "pdf",
-              "title": "بطاقة تقييم اول السنة",
-              "url": "uploads/1797274941134-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "نفسي اجتماعي",
-              "url": "uploads/1797274634057-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "معرفي",
-              "url": "uploads/1797274648377-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "حس حركي",
-              "url": "uploads/1797274686280-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "اللغوي",
-              "url": "uploads/1797274697261-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797274760661-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "شبكة تقييم مشروع",
-              "url": "uploads/1797275034265-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "تقييم المدرس",
-              "url": "uploads/1797275235835-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "تقييم القسم",
-              "url": "uploads/1797275274429-pdf.pdf"
-            },
-            {
-              "type": "image",
-              "title": "التفريق في التقييم",
-              "url": "uploads/1797275316808-Capturedcran2026-12-14140732.png"
-            }
-          ]
-        },
-        {
-          "title": "التوظيف البيداغوجي",
-          "items": [
-            {
-              "type": "video",
-              "title": "التوظيف البيداغويجي؟",
-              "url": "uploads/1797322609896-video.mp4"
-            },
-            {
-              "type": "video",
-              "title": "التوظيف_البيداغوجي__كيفاش_المدرس_يبني_شخصية_الطفل",
-              "url": "uploads/1797360423896-_______.mp4"
-            },
-            {
-              "type": "image",
-              "title": "التوظيف البيداغوجي",
-              "url": "uploads/1797360087317-Capturedecran2026-12-15a54333P.png"
-            }
-          ]
-        },
-        {
-          "title": "قسم جديد",
-          "items": []
-        }
-      ]
+     "title": "التقديم",
+     "items": [
+      {
+       "type": "video",
+       "title": "الحقيبة البيداغوجية للسنة التحضيرية",
+       "url": "uploads/1797276613450-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "توحيد العمل",
+       "url": "uploads/1797355955169-5bd8d3b2-0175-499b-9ebe-7aa88f.webp"
+      },
+      {
+       "type": "image",
+       "title": "مُدرّس/ طفل",
+       "url": "uploads/1797327420655-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "الحقيبة البيداغوجي  للسنة التحضيرية",
+       "url": "uploads/1797357618847-video.mp4"
+      },
+      {
+       "type": "video",
+       "title": "كيفاش_الطفولة_المبكرة_تبني_مستقبل_الصغير_في_تونس؟",
+       "url": "uploads/1797414949023-_______.mp4"
+      }
+     ]
     },
     {
-      "id": "nb2",
-      "title": "المشاريع",
-      "color": "#ff6a13",
-      "icon": "puzzle",
-      "sections": [
-        {
-          "title": "المشاريع",
-          "items": [
-            {
-              "type": "image",
-              "title": "Capture d’écran 2026-12-14 à 9.02.17 PM",
-              "url": "uploads/1797279042707-Capturedecran2026-12-14a90217P.png"
-            }
-          ],
-          "doorId": "door1"
-        },
-        {
-          "title": "المشروع 1:   نهاري في عائلتي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": " خطاطة مشروع نهاري في عائلتي",
-              "url": "uploads/1797286929802-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797260519013-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797260587198-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797261184977-1.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797269953070-1.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797261231367-1.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "خطاطة العمل اليومي 1:1",
-              "url": "uploads/1797287633888-11.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "خطاطة العمل اليومي 2:1",
-              "url": "uploads/1797287649031-21.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "شبكة تقييم  مشروع نهاري",
-              "url": "uploads/1797287758761-pdf.pdf"
-            },
-            {
-              "type": "image",
-              "title": "ملحق النفسي الاج : انشودة",
-              "url": "uploads/1797287987464-Capturedecran2026-12-14a113927.png"
-            }
-          ],
-          "doorId": "door1"
-        },
-        {
-          "title": "المشروع 2: مدرستي الجميلة",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797260910306-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797260955496-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797267834222-2.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797267824061-2.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "الحسي الحركي",
-              "url": "uploads/1797270240332-madrasatijamila.pdf"
-            }
-          ],
-          "doorId": "door1"
-        },
-        {
-          "title": "المشروع 3: جسمي مسؤوليتي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797262297242-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797262347337-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269765907-3.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797269787727-3.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269817209-jismimas2ouliyati.pdf"
-            }
-          ],
-          "doorId": "door1"
-        },
-        {
-          "title": "المشروع 4: أريد أن أكون",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي ",
-              "url": "uploads/1797268185651-anakn.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797268220877-4.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة ",
-              "url": "uploads/1797268263946-4.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271009468-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271038027-pdf.pdf"
-            }
-          ],
-          "doorId": "door1"
-        },
-        {
-          "title": "المشروع 5: صحتي و نمائي في غذائي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797268292688-5.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797268319333-5.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي ",
-              "url": "uploads/1797268366257-sahati5.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271094945-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271155725-pdf.pdf"
-            }
-          ],
-          "doorId": "door2"
-        },
-        {
-          "title": "المشروع 6: الأماكن من حولنا",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797268437339-elam6.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797268460889-6.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797268489748-6.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271211858-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271256909-pdf.pdf"
-            },
-            {
-              "type": "video",
-              "title": "8eb8fbc9-d365-4edc-90c4-b094a110ac9f (1)",
-              "url": "uploads/1797361546918-8eb8fbc9-d365-4edc-90c4-b094a1.mp4"
-            },
-            {
-              "type": "image",
-              "title": "النبتة الاماكن من حولنا",
-              "url": "uploads/1797374154819-image.webp"
-            },
-            {
-              "type": "image",
-              "title": "Main",
-              "url": "uploads/1797374206895-Main.png"
-            },
-            {
-              "type": "video",
-              "title": "أنشودة السلام عليكم / 1",
-              "url": "https://www.youtube.com/watch?v=J3ji4fCoa_s"
-            },
-            {
-              "type": "video",
-              "title": "آداب التصرف في الاماكن العامة /2",
-              "url": "https://www.youtube.com/watch?v=joQeedobrEs"
-            },
-            {
-              "type": "image",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797417123817-image.png"
-            },
-            {
-              "type": "image",
-              "title": "الحس حركي",
-              "url": "uploads/1797417137494-image.jpeg"
-            },
-            {
-              "type": "image",
-              "title": "النفسي الاجتماعي",
-              "url": "uploads/1797417155853-image.jpeg"
-            },
-            {
-              "type": "image",
-              "title": "المعرفي",
-              "url": "uploads/1797417173575-image.jpeg"
-            },
-            {
-              "type": "image",
-              "title": "النبتة الاماكن من حولنا",
-              "url": "uploads/1797417194843-image.webp"
-            }
-          ],
-          "doorId": "door2"
-        },
-        {
-          "title": "المشروع 7: وسيلتي في التنقل",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "خطاطة_مشروع_وسيلتي_في_التنقل",
-              "url": "uploads/1797359355830-____.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797268562439-7.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797268589347-7.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797268980790-7.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271386008-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271453524-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المخططات_اليومية_الاسبوع_الاول_وسيلتي_في_التنقل",
-              "url": "uploads/1797359343599-______.pdf"
-            }
-          ],
-          "doorId": "door2"
-        },
-        {
-          "title": "المشروع 8: رحلة في عالم الحيوان",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269013753-rihla8.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797269041739-8.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269061743-8.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271512141-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271574423-pdf.pdf"
-            }
-          ],
-          "doorId": "door2"
-        },
-        {
-          "title": "المشروع 9: لبسة أجدادي تراث بلادي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269098558-9.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269119286-libsajdouuuudi9.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797269145128-9.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797271906365-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797271975196-pdf.pdf"
-            }
-          ],
-          "doorId": "door2"
-        },
-        {
-          "title": "المشروع 10 : علم بلادي  رمز أجدادي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797269194407-10.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269222621-10.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269419643-alambi10.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797272058923-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "مجال النفسي الاجتماعي",
-              "url": "uploads/1797272097163-pdf.pdf"
-            }
-          ],
-          "doorId": "door3"
-        },
-        {
-          "title": "المشروع 11: آداب الطريق خير رفيق",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269440463-adtarik11.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797269452773-11.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269478838-11.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "مجال النفسي الاجتماعي",
-              "url": "uploads/1797272147233-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797272206878-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "خطاطة عمل يومي 1",
-              "url": "uploads/1797371352681-1.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "خطاطة عمل يومي 2",
-              "url": "uploads/1797371363289-2.pdf"
-            }
-          ],
-          "doorId": "door3"
-        },
-        {
-          "title": "المشروع 12: رحلة في بلادي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269503996-12.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269514599-rihlafibil12.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797269577181-12.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797272276772-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797272308772-pdf.pdf"
-            }
-          ],
-          "doorId": "door3"
-        },
-        {
-          "title": "المشروع 13: رحلة في العالم",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي",
-              "url": "uploads/1797269601330-13.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269635011-13.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269649330-rihlafalm13.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797272356285-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797272400179-pdf.pdf"
-            }
-          ],
-          "doorId": "door3"
-        },
-        {
-          "title": "المشروع 14: فرحتي في عائلتي",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "المجال الحسي الحركي",
-              "url": "uploads/1797269684424-farhati14.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال المعرفي ",
-              "url": "uploads/1797269691873-14.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "التربية الدامجة",
-              "url": "uploads/1797269712960-14.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال اللغوي",
-              "url": "uploads/1797272458525-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "المجال النفسي الاجتماعي",
-              "url": "uploads/1797272493992-pdf.pdf"
-            }
-          ],
-          "doorId": "door3"
-        }
-      ],
-      "doors": [
-        {
-          "id": "door1",
-          "title": "الباب الأول"
-        },
-        {
-          "id": "door2",
-          "title": "الباب الثاني"
-        },
-        {
-          "id": "door3",
-          "title": "الباب الثالث"
-        }
-      ]
+     "title": "الحقيبة البيداغوجية",
+     "items": [
+      {
+       "type": "image",
+       "title": "الحقيبة_البيداغوجية_للسنة_التحضيرية",
+       "url": "uploads/1797276710017-___.png"
+      },
+      {
+       "type": "video",
+       "title": "الحقيبة البيداغوجية",
+       "url": "uploads/1797277110457-video.mp4"
+      },
+      {
+       "type": "video",
+       "title": "أسرار_التعامل_مع_الحقيبة_البيداغوجية_للسنة_التحضيرية",
+       "url": "uploads/1797281155959-______.mp4"
+      },
+      {
+       "type": "pdf",
+       "title": "حين_يبدأ_التخطيط_من_الطفل",
+       "url": "uploads/1797357650650-____.pdf"
+      }
+     ]
     },
     {
-      "id": "nb3",
-      "title": "ملاحق",
-      "color": "#19c23c",
-      "icon": "link",
-      "sections": [
-        {
-          "title": "وثائق رقمية",
-          "items": [
-            {
-              "type": "pdf",
-              "title": "منهاج 25",
-              "url": "uploads/1797276371325-25.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "دليل الثلاثي",
-              "url": "uploads/1797276401630-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "الاطار المرجعي للكفايات المهنية لمدرس السنة التحضيرية",
-              "url": "uploads/1797277736914-pdf.pdf"
-            },
-            {
-              "type": "pdf",
-              "title": "الحقيبة التجريبية",
-              "url": "uploads/1797277917087-pdf.pdf"
-            }
-          ]
-        },
-        {
-          "title": "مواقع ",
-          "items": []
-        },
-        {
-          "title": "قسم جديد",
-          "items": []
-        }
-      ]
+     "title": "الاستقبال المطمئن",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 8.59.05 PM",
+       "url": "uploads/1797278390863-Capturedecran2026-12-14a85905P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "الاستقبال المطمئن",
+       "url": "uploads/1797266736750-reception.pdf"
+      },
+      {
+       "type": "image",
+       "title": "فترة الاستقبال المطمئن :سبتمبر",
+       "url": "uploads/1797286539723-image.jpeg"
+      },
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 11.11.00 PM",
+       "url": "uploads/1797286529284-Capturedecran2026-12-14a111100.png"
+      },
+      {
+       "type": "video",
+       "title": "شنوة_سر_الاستقبال_المطمئن_في_التحضيري؟",
+       "url": "uploads/1797288515335-_____.mp4"
+      }
+     ]
     },
     {
-      "id": "nb4",
-      "title": "نماذج",
-      "color": "#7b61c9",
-      "icon": "music",
-      "sections": [
-        {
-          "title": "نماذج",
-          "items": []
-        }
-      ]
+     "title": "الفضاءات",
+     "items": [
+      {
+       "type": "video",
+       "title": "فضاء قسم السنة التحضيرية",
+       "url": "uploads/1797327754449-video.mp4"
+      },
+      {
+       "type": "pdf",
+       "title": "الفضاءات : القسم النظري  ",
+       "url": "uploads/1797266977915-lespacepages68-72.pdf"
+      },
+      {
+       "type": "video",
+       "title": "الفضاء",
+       "url": "uploads/1797263512171-video.mp4"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكة تقييم الفضاء  ",
+       "url": "uploads/1797266890584-lespacepage80.pdf"
+      }
+     ]
+    },
+    {
+     "title": "المجالات",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 9.20.31 PM",
+       "url": "uploads/1797279649455-Capturedecran2026-12-14a92031P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "الكفايات والمجالات",
+       "url": "uploads/1797278947009-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "الشمول",
+       "url": "uploads/1797282245686-video.mp4"
+      },
+      {
+       "type": "video",
+       "title": "المجال اللغوي والمقاربات المعتمدة",
+       "url": "uploads/1797322645711-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "التخطيط والاعداد",
+       "url": "uploads/1797327812343-image.jpg"
+      }
+     ]
+    },
+    {
+     "title": "التخطيط والاعداد",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 8.59.05 PM",
+       "url": "uploads/1797278416446-Capturedecran2026-12-14a85905P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "توزيعية المشاريع",
+       "url": "uploads/1797275784487-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التدرج السنوي \"نفسي اجتماعي\"",
+       "url": "uploads/1797274510616-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التدرج السنوي \"معرفي\"",
+       "url": "uploads/1797275661027-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التدرج السنوي \"حس حركي\"",
+       "url": "uploads/1797275677139-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التدرج السنوي \"اللغوي\"",
+       "url": "uploads/1797275711615-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "1_المجال_الحسي_الحركي",
+       "url": "uploads/1797276836541-1___.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "2_المجال_اللغوي",
+       "url": "uploads/1797276859148-2__.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "3_المجال المعرفي_الرياضي_المنطقي",
+       "url": "uploads/1797276878811-3____.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "3_المجال المعرفي_الإيقاظي_العلمي",
+       "url": "uploads/1797276906179-4____.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "3_المجال المعرفي_التكنولوجي",
+       "url": "uploads/1797276931093-5___.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "4_المجال_النفسي_الاجتماعي",
+       "url": "uploads/1797276953921-6___.pdf"
+      },
+      {
+       "type": "image",
+       "title": "التخطيط والاعداد",
+       "url": "uploads/1797327789874-image.jpg"
+      }
+     ]
+    },
+    {
+     "title": "دفتر اعداد الدروس",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 9.02.10 PM",
+       "url": "uploads/1797278590790-Capturedecran2026-12-14a90210P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "دفتر اعداد",
+       "url": "uploads/1797278638470-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "نموذج اول لدفتر",
+       "url": "uploads/1797278803320-image.png"
+      },
+      {
+       "type": "image",
+       "title": "نموذج ثاني",
+       "url": "uploads/1797278812070-image.png"
+      }
+     ]
+    },
+    {
+     "title": "التربية الدامجة",
+     "items": [
+      {
+       "type": "image",
+       "title": "التربية الدامجة ",
+       "url": "uploads/1797289670763-image.png"
+      },
+      {
+       "type": "image",
+       "title": "المقاربات المعتمدة",
+       "url": "uploads/1797289600768-Capturedecran2026-12-15a120319.png"
+      },
+      {
+       "type": "image",
+       "title": "المقاربة اللعبية والتربية الدامجة",
+       "url": "uploads/1797289548742-Capturedecran2026-12-15a120310.png"
+      },
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-15 à 12.03.33 AM",
+       "url": "uploads/1797289634418-Capturedecran2026-12-15a120333.png"
+      },
+      {
+       "type": "image",
+       "title": "Sans titre",
+       "url": "uploads/1797289704733-Sanstitre.png"
+      },
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-15 à 9.11.24 AM",
+       "url": "uploads/1797322574836-Capturedecran2026-12-15a91124A.png"
+      },
+      {
+       "type": "video",
+       "title": "كيفاش_نستثمرو_فرط_الحركة_عند_الصغار؟",
+       "url": "uploads/1797415750594-_____.mp4"
+      }
+     ]
+    },
+    {
+     "title": "التقييم",
+     "items": [
+      {
+       "type": "video",
+       "title": "التقييم في السنة التحضيرية",
+       "url": "uploads/1797273558452-video.mp4"
+      },
+      {
+       "type": "pdf",
+       "title": "بطاقة تقييم اول السنة",
+       "url": "uploads/1797274941134-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "نفسي اجتماعي",
+       "url": "uploads/1797274634057-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "معرفي",
+       "url": "uploads/1797274648377-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "حس حركي",
+       "url": "uploads/1797274686280-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "اللغوي",
+       "url": "uploads/1797274697261-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797274760661-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكة تقييم مشروع",
+       "url": "uploads/1797275034265-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "تقييم المدرس",
+       "url": "uploads/1797275235835-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "تقييم القسم",
+       "url": "uploads/1797275274429-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "التفريق في التقييم",
+       "url": "uploads/1797275316808-Capturedcran2026-12-14140732.png"
+      }
+     ]
+    },
+    {
+     "title": "التوظيف البيداغوجي",
+     "items": [
+      {
+       "type": "video",
+       "title": "التوظيف البيداغويجي؟",
+       "url": "uploads/1797322609896-video.mp4"
+      },
+      {
+       "type": "video",
+       "title": "التوظيف_البيداغوجي__كيفاش_المدرس_يبني_شخصية_الطفل",
+       "url": "uploads/1797360423896-_______.mp4"
+      },
+      {
+       "type": "image",
+       "title": "التوظيف البيداغوجي",
+       "url": "uploads/1797360087317-Capturedecran2026-12-15a54333P.png"
+      }
+     ]
+    },
+    {
+     "title": "قسم جديد",
+     "items": []
     }
-  ]
+   ]
+  },
+  {
+   "id": "nb2",
+   "title": "المشاريع",
+   "color": "#ff6a13",
+   "icon": "puzzle",
+   "sections": [
+    {
+     "title": "المشاريع",
+     "items": [
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-14 à 9.02.17 PM",
+       "url": "uploads/1797279042707-Capturedecran2026-12-14a90217P.png"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 1:   نهاري في عائلتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": " خطاطة مشروع نهاري في عائلتي",
+       "url": "uploads/1797286929802-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260519013-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260587198-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797261184977-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269953070-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797261231367-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة العمل اليومي 1:1",
+       "url": "uploads/1797287633888-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة العمل اليومي 2:1",
+       "url": "uploads/1797287649031-21.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكة تقييم  مشروع نهاري",
+       "url": "uploads/1797287758761-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "ملحق النفسي الاج : انشودة",
+       "url": "uploads/1797287987464-Capturedecran2026-12-14a113927.png"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 2: مدرستي الجميلة",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797260910306-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797260955496-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797267834222-2.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797267824061-2.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "الحسي الحركي",
+       "url": "uploads/1797270240332-madrasatijamila.pdf"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 3: جسمي مسؤوليتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797262297242-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797262347337-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269765907-3.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269787727-3.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269817209-jismimas2ouliyati.pdf"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 4: أريد أن أكون",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي ",
+       "url": "uploads/1797268185651-anakn.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797268220877-4.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة ",
+       "url": "uploads/1797268263946-4.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271009468-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271038027-pdf.pdf"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 5: صحتي و نمائي في غذائي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797268292688-5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797268319333-5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي ",
+       "url": "uploads/1797268366257-sahati5.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271094945-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271155725-pdf.pdf"
+      }
+     ],
+     "doorId": "door1"
+    },
+    {
+     "title": "المشروع 6: الأماكن من حولنا",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797268437339-elam6.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797268460889-6.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797268489748-6.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271211858-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271256909-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "8eb8fbc9-d365-4edc-90c4-b094a110ac9f (1)",
+       "url": "uploads/1797361546918-8eb8fbc9-d365-4edc-90c4-b094a1.mp4"
+      },
+      {
+       "type": "image",
+       "title": "النبتة الاماكن من حولنا",
+       "url": "uploads/1797374154819-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "Main",
+       "url": "uploads/1797374206895-Main.png"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة السلام عليكم / 1",
+       "url": "https://www.youtube.com/watch?v=J3ji4fCoa_s"
+      },
+      {
+       "type": "video",
+       "title": "آداب التصرف في الاماكن العامة /2",
+       "url": "https://www.youtube.com/watch?v=joQeedobrEs"
+      },
+      {
+       "type": "image",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797417123817-image.png"
+      },
+      {
+       "type": "image",
+       "title": "الحس حركي",
+       "url": "uploads/1797417137494-image.jpeg"
+      },
+      {
+       "type": "image",
+       "title": "النفسي الاجتماعي",
+       "url": "uploads/1797417155853-image.jpeg"
+      },
+      {
+       "type": "image",
+       "title": "المعرفي",
+       "url": "uploads/1797417173575-image.jpeg"
+      },
+      {
+       "type": "image",
+       "title": "النبتة الاماكن من حولنا",
+       "url": "uploads/1797417194843-image.webp"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 7: وسيلتي في التنقل",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "خطاطة_مشروع_وسيلتي_في_التنقل",
+       "url": "uploads/1797359355830-____.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797268562439-7.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797268589347-7.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797268980790-7.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271386008-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271453524-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المخططات_اليومية_الاسبوع_الاول_وسيلتي_في_التنقل",
+       "url": "uploads/1797359343599-______.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 8: رحلة في عالم الحيوان",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269013753-rihla8.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269041739-8.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269061743-8.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271512141-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271574423-pdf.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 9: لبسة أجدادي تراث بلادي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269098558-9.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269119286-libsajdouuuudi9.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269145128-9.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797271906365-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797271975196-pdf.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 10 : علم بلادي  رمز أجدادي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269194407-10.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269222621-10.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269419643-alambi10.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272058923-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "مجال النفسي الاجتماعي",
+       "url": "uploads/1797272097163-pdf.pdf"
+      }
+     ],
+     "doorId": "door2"
+    },
+    {
+     "title": "المشروع 11: آداب الطريق خير رفيق",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269440463-adtarik11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269452773-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269478838-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "مجال النفسي الاجتماعي",
+       "url": "uploads/1797272147233-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272206878-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 1",
+       "url": "uploads/1797371352681-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 2",
+       "url": "uploads/1797371363289-2.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
+     "title": "المشروع 12: رحلة في بلادي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269503996-12.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269514599-rihlafibil12.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269577181-12.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272276772-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797272308772-pdf.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
+     "title": "المشروع 13: رحلة في العالم",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269601330-13.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269635011-13.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269649330-rihlafalm13.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797272356285-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272400179-pdf.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
+     "title": "المشروع 14: فرحتي في عائلتي",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269684424-farhati14.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269691873-14.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269712960-14.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272458525-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797272493992-pdf.pdf"
+      }
+     ],
+     "doorId": "door3"
+    }
+   ],
+   "doors": [
+    {
+     "id": "door1",
+     "title": "الثلاثي الأوّل"
+    },
+    {
+     "id": "door2",
+     "title": "الثلاثي الثاني"
+    },
+    {
+     "id": "door3",
+     "title": "الثلاثي الثالث"
+    }
+   ]
+  },
+  {
+   "id": "nb3",
+   "title": "ملاحق",
+   "color": "#19c23c",
+   "icon": "link",
+   "sections": [
+    {
+     "title": "وثائق رقمية",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "منهاج 25",
+       "url": "uploads/1797276371325-25.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي",
+       "url": "uploads/1797276401630-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "الاطار المرجعي للكفايات المهنية لمدرس السنة التحضيرية",
+       "url": "uploads/1797277736914-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "الحقيبة التجريبية",
+       "url": "uploads/1797277917087-pdf.pdf"
+      }
+     ]
+    },
+    {
+     "title": "مواقع ",
+     "items": []
+    },
+    {
+     "title": "قسم جديد",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "nb4",
+   "title": "نماذج",
+   "color": "#7b61c9",
+   "icon": "star",
+   "sections": [
+    {
+     "title": "صور من مشاريع محلية",
+     "items": []
+    },
+    {
+     "title": "قسم جديد",
+     "items": []
+    }
+   ]
+  }
+ ]
 }
