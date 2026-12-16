@@ -55,7 +55,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const COLORS=["#ff2e93","#ff6a13","#19c23c","#1e90ff","#9b3dff","#ffc400"],ICONS={star:"⭐",pencil:"✏️",heart:"❤️"},TY={image:"🖼️",video:"🎬",pdf:"📄"};
 const DEF=()=>({site:{title:"الحقيبة البيداغوجية للسنة التحضيرية",tagline:"افتح حقيبتك واختر دفترك",adminUrl:"admin/"},notebooks:[{id:"nb"+Date.now(),title:"الدفتر الأول",color:COLORS[0],icon:"star",sections:[{title:"القسم الأول",items:[]}]}]});
-let cfg=JSON.parse(localStorage.getItem("cfg")||"{}"),D,sha=null,ni=0,si=0,dirty=false,busy=false;
+let cfg=JSON.parse(localStorage.getItem("cfg")||"{}"),D,sha=null,ni=0,si=0,di=0,dirty=false,busy=false;
 const say=(m,e)=>{const t=$("toast");t.textContent=m;t.className=e?"err":"";t.style.display="block";clearTimeout(say.t);say.t=setTimeout(()=>t.style.display="none",e?7000:3500)};
 const siteBase=()=>(cfg.site||"../").replace(/([^/])$/,"$1/");
 const gh=async(path,method="GET",body)=>{
@@ -69,7 +69,7 @@ async function load(){
   if(!cfg.token||!cfg.repo){$("app").innerHTML="";return openCfg()}
   try{const j=await gh("data.json");D=JSON.parse(dec(j.content));sha=j.sha}
   catch(e){if(e.status===404){D=DEF();sha=null;dirty=true}else{say("تعذّر الاتصال: "+e.message+" — راجع الإعدادات.",1);$("app").innerHTML="";return}}
-  D.site=D.site||{};ni=si=0;draw()}
+  D.site=D.site||{};const pn=D.notebooks.find(x=>x.id==="nb2");if(pn){pn.doors=pn.doors||[{id:"door1",title:"الباب الأول"},{id:"door2",title:"الباب الثاني"},{id:"door3",title:"الباب الثالث"}];pn.sections.forEach((s,i)=>{if(!s.doorId)s.doorId=i<5?"door1":i<10?"door2":"door3"})}ni=si=di=0;draw()}
 async function save(){
   if(busy)return;busy=true;$("save").disabled=true;
   try{D.site.adminUrl=D.site.adminUrl||"admin/";
@@ -81,7 +81,10 @@ function openCfg(){$("c_repo").value=cfg.repo||"";$("c_branch").value=cfg.branch
 const nb=()=>D.notebooks[ni],sc=()=>nb().sections[si];
 const prev=it=>it._p||(/^(https?:|data:|blob:)/.test(it.url||"")?it.url:siteBase()+(it.url||""));
 function draw(){
-  if(!D)return;const n=nb(),s=n&&sc();$("viewsite").href=siteBase();
+  if(!D)return;const n=nb(),s=n&&sc(),isProjects=n&&n.id==="nb2";
+  if(isProjects){n.doors=n.doors||[{id:"door1",title:"الباب الأول"},{id:"door2",title:"الباب الثاني"},{id:"door3",title:"الباب الثالث"}];if(!n.doors[di])di=0}
+  $("viewsite").href=siteBase();
+  const visibleSections=isProjects?n.sections.map((x,i)=>({...x,_idx:i})).filter(x=>x.doorId===(n.doors[di]?.id||"door1")):n.sections.map((x,i)=>({...x,_idx:i}));
   $("app").innerHTML=`<div class="lay"><aside>
   <div class="box"><h2>الموقع</h2><div class="row"><input dir="auto" data-k="title" value="${esc(D.site.title)}" placeholder="عنوان الموقع"></div><div class="row"><input dir="auto" data-k="tag" value="${esc(D.site.tagline)}" placeholder="العبارة التعريفية"></div></div>
   <div class="box nbs"><h2>الدفاتر <small>(3 كحد أقصى)</small></h2>${D.notebooks.map((b,i)=>`<button data-a="nb" data-i="${i}" class="${i===ni?"on":""}"><span class="dot" style="background:${b.color}"></span>${esc(b.title)}</button>`).join("")}<button class="p" data-a="addnb" ${D.notebooks.length>=3?"disabled":""}>＋ إضافة دفتر</button></div></aside>
@@ -89,23 +92,25 @@ function draw(){
    <div class="row"><input dir="auto" data-k="nbt" value="${esc(n.title)}" placeholder="اسم الدفتر"><button class="d" data-a="delnb">حذف الدفتر</button></div>
    <div class="row">اللون: ${COLORS.map(c=>`<button class="sw ${c===n.color?"on":""}" style="background:${c}" data-a="col" data-c="${c}" aria-label="${c}"></button>`).join("")}<input type="color" value="${n.color}" data-k="col"></div>
    <div class="row">الأيقونة: ${Object.keys(ICONS).map(k=>`<button data-a="ico" data-c="${k}" class="${k===n.icon?"on":""}" style="${k===n.icon?"background:#ffd93d":""}">${ICONS[k]}</button>`).join("")}</div></div>
-  <div class="box"><h2>الأقسام</h2><div class="row tabs">${n.sections.map((x,i)=>`<button data-a="sec" data-i="${i}" class="${i===si?"on":""}">${esc(x.title)}</button>`).join("")}<button class="p" data-a="addsec">＋ قسم</button></div>
-   ${s?`<div class="row"><input dir="auto" data-k="sect" value="${esc(s.title)}" placeholder="اسم القسم"><button data-a="secfirst" title="نقل هذا القسم ليصبح الأول">⇥ إلى الأول</button><button data-a="secl" title="تقديم">▶</button><button data-a="secr" title="تأخير">◀</button><button class="d" data-a="delsec">حذف القسم</button></div>`:""}</div>
-  ${s?`<div class="box"><h2>المحتوى في «${esc(s.title)}»</h2>
+  ${isProjects?`<div class="box"><h2>أبواب دفتر المشاريع</h2><p>سمِّ الأبواب الثلاثة، ثم اختر بابًا لإضافة الأقسام (الأصناف) التابعة له.</p><div class="row tabs">${n.doors.map((d,i)=>`<button data-a="door" data-i="${i}" class="${i===di?"on":""}">🚪 ${esc(d.title)}</button>`).join("")}</div>${n.doors.map((d,i)=>`<div class="row"><label>اسم الباب ${i+1}</label><input dir="auto" data-k="doorTitle" data-i="${i}" value="${esc(d.title)}" placeholder="اسم الباب ${i+1}"></div>`).join("")}</div>`:""}
+  <div class="box"><h2>${isProjects?`الأقسام داخل «${esc(n.doors[di].title)}»`:"الأقسام"}</h2><div class="row tabs">${visibleSections.map((x)=>`<button data-a="sec" data-i="${x._idx}" class="${x._idx===si?"on":""}">${esc(x.title)}</button>`).join("")}<button class="p" data-a="addsec">＋ إضافة قسم</button></div>
+   ${s&&( !isProjects || s.doorId===(n.doors[di]?.id||"door1"))?`<div class="row"><input dir="auto" data-k="sect" value="${esc(s.title)}" placeholder="اسم القسم">${isProjects?`<select data-k="sectDoor"><option value="door1" ${s.doorId==="door1"?"selected":""}>${esc(n.doors[0].title)}</option><option value="door2" ${s.doorId==="door2"?"selected":""}>${esc(n.doors[1].title)}</option><option value="door3" ${s.doorId==="door3"?"selected":""}>${esc(n.doors[2].title)}</option></select>`:""}<button data-a="secfirst" title="نقل هذا القسم ليصبح الأول">⇥ إلى الأول</button><button data-a="secl" title="تقديم">▶</button><button data-a="secr" title="تأخير">◀</button><button class="d" data-a="delsec">حذف القسم</button></div>`:""}</div>
+  ${s&&(!isProjects||s.doorId===(n.doors[di]?.id||"door1"))?`<div class="box"><h2>المحتوى في «${esc(s.title)}»</h2>
    <div class="drop" id="drop"><p>اسحب الصور أو الفيديوهات أو ملفات PDF إلى هنا، أو <input type="file" id="files" multiple accept="image/*,video/*,application/pdf"></p><small>تُصغَّر الصور تلقائيًا. اجعل الفيديو أقل من 25 ميغابايت تقريبًا، أو الصق رابط يوتيوب أدناه.</small></div>
    <div class="row"><input type="url" dir="ltr" id="lnk" placeholder="…أو الصق رابطًا (يوتيوب، PDF، صورة)"><input dir="auto" id="lt" placeholder="العنوان"><select id="ltype"><option value="">تلقائي</option><option value="image">صورة</option><option value="video">فيديو</option><option value="pdf">PDF</option></select><button class="p" data-a="addlink">إضافة الرابط</button></div>
    ${s.items.length?`<div class="items">${s.items.map((it,i)=>`<div class="it">${it.type==="image"?`<img class="th" src="${esc(prev(it))}" alt="">`:`<span class="th">${TY[it.type]||"📄"}</span>`}<input dir="auto" data-k="it" data-i="${i}" value="${esc(it.title)}"><div class="row"><button data-a="itfirst" data-i="${i}" title="نقل إلى الأول">⇥</button><button data-a="itl" data-i="${i}" title="تقديم">▶</button><button data-a="itr" data-i="${i}" title="تأخير">◀</button><button class="d" data-a="delit" data-i="${i}">حذف</button></div></div>`).join("")}</div>`:"<p>لا يوجد محتوى بعد.</p>"}</div>`:""}`:"<p>أضف دفترًا للبدء.</p>"}</main></div>`;
-  const dr=$("drop");if(dr){dr.ondragover=e=>{e.preventDefault();dr.classList.add("hot")};dr.ondragleave=()=>dr.classList.remove("hot");dr.ondrop=e=>{e.preventDefault();dr.classList.remove("hot");addFiles(e.dataTransfer.files)};$("files").onchange=e=>{addFiles(e.target.files);e.target.value=""}}}
+  const dr=$("drop");if(dr){dr.ondragover=e=>{e.preventDefault();dr.classList.add("hot")};dr.ondragleave=()=>dr.classList.remove("hot");dr.ondrop=e=>{e.preventDefault();dr.classList.remove("hot");addFiles(e.dataTransfer.files)};$("files").onchange=e=>{addFiles(e.target.files);e.target.value=""}}
+}
 const mv=(a,i,d)=>{const j=i+d;if(j<0||j>=a.length)return false;[a[i],a[j]]=[a[j],a[i]];return true};
 const kind=(u,t)=>t||(/youtu\.?be/.test(u)||/\.(mp4|webm|mov)(\?|$)/i.test(u)?"video":/\.pdf(\?|$)/i.test(u)?"pdf":"image");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,i=+b.dataset.i;let ch=true;
   if(a==="cfg")return openCfg();if(a==="cfgclose")return $("dlg").close();if(a==="save")return save();
   if(a==="cfgsave"){cfg={repo:$("c_repo").value.trim().replace(/^https?:\/\/github\.com\//,"").replace(/\/$/,""),branch:$("c_branch").value.trim()||"main",token:$("c_token").value.trim(),site:$("c_site").value.trim()||"../"};localStorage.setItem("cfg",JSON.stringify(cfg));$("dlg").close();return load()}
-  if(a==="nb"){ni=i;si=0;ch=false}else if(a==="sec"){si=i;ch=false}
+  if(a==="nb"){ni=i;si=0;di=0;if(nb()?.id==="nb2"){const first=nb().sections.findIndex(x=>x.doorId===(nb().doors?.[0]?.id||"door1"));si=first<0?0:first}ch=false}else if(a==="sec"){si=i;ch=false}else if(a==="door"){di=i;const first=nb().sections.findIndex(x=>x.doorId===(nb().doors?.[di]?.id||"door1"));si=first<0?0:first;ch=false}
   else if(a==="addnb"){D.notebooks.push({id:"nb"+Date.now(),title:"دفتر جديد",color:COLORS[D.notebooks.length%6],icon:"star",sections:[{title:"قسم جديد",items:[]}]});ni=D.notebooks.length-1;si=0}
   else if(a==="delnb"){if(!confirm("حذف هذا الدفتر وكل ما فيه؟"))return;D.notebooks.splice(ni,1);ni=0;si=0}
   else if(a==="col")nb().color=b.dataset.c;else if(a==="ico")nb().icon=b.dataset.c;
-  else if(a==="addsec"){nb().sections.push({title:"قسم جديد",items:[]});si=nb().sections.length-1}
+  else if(a==="addsec"){nb().sections.push({title:"قسم جديد",items:[],...(nb().id==="nb2"?{doorId:nb().doors?.[di]?.id||"door1"}:{})});si=nb().sections.length-1}
   else if(a==="delsec"){if(!confirm("حذف هذا القسم؟"))return;nb().sections.splice(si,1);si=0}
   else if(a==="secl"){if(mv(nb().sections,si,-1))si--}else if(a==="secr"){if(mv(nb().sections,si,1))si++}
   else if(a==="secfirst"){if(si>0){const x=nb().sections.splice(si,1)[0];nb().sections.unshift(x);si=0}}
@@ -116,6 +121,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b
   if(ch)dirty=true;draw()});
 document.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;const v=e.target.value;dirty=true;
   if(k==="title")D.site.title=v;else if(k==="tag")D.site.tagline=v;else if(k==="nbt")nb().title=v;else if(k==="sect")sc().title=v;else if(k==="it")sc().items[+e.target.dataset.i].title=v;
+  else if(k==="doorTitle")nb().doors[+e.target.dataset.i].title=v;else if(k==="sectDoor")sc().doorId=v;
   else if(k==="col"){nb().color=v}});
 addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
 function shrink(f){return new Promise(res=>{if(!/^image\/(jpeg|png)$/.test(f.type))return res(f);const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{URL.revokeObjectURL(u);const m=1600,r=Math.min(1,m/Math.max(im.width,im.height));if(r===1)return res(f);const c=document.createElement("canvas");c.width=im.width*r;c.height=im.height*r;c.getContext("2d").drawImage(im,0,0,c.width,c.height);c.toBlob(b=>res(b||f),f.type,.85)};im.onerror=()=>res(f);im.src=u})}
