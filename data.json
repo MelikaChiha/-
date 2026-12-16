@@ -930,6 +930,47 @@
      "doorId": "door3"
     },
     {
+     "title": "المشروع 11: آداب الطريق خير رفيق",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797269440463-adtarik11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال المعرفي ",
+       "url": "uploads/1797269452773-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269478838-11.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "مجال النفسي الاجتماعي",
+       "url": "uploads/1797272147233-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797272206878-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 1",
+       "url": "uploads/1797371352681-1.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي 2",
+       "url": "uploads/1797371363289-2.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
      "title": "المشروع 12: رحلة في بلادي",
      "items": [
       {
@@ -1021,47 +1062,6 @@
       }
      ],
      "doorId": "door4"
-    },
-    {
-     "title": "المشروع 11: آداب الطريق خير رفيق",
-     "items": [
-      {
-       "type": "pdf",
-       "title": "المجال الحسي الحركي",
-       "url": "uploads/1797269440463-adtarik11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال المعرفي ",
-       "url": "uploads/1797269452773-11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797269478838-11.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "مجال النفسي الاجتماعي",
-       "url": "uploads/1797272147233-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "المجال اللغوي",
-       "url": "uploads/1797272206878-pdf.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة عمل يومي 1",
-       "url": "uploads/1797371352681-1.pdf"
-      },
-      {
-       "type": "pdf",
-       "title": "خطاطة عمل يومي 2",
-       "url": "uploads/1797371363289-2.pdf"
-      }
-     ],
-     "doorId": "door3"
     }
    ],
    "doors": [
