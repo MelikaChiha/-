@@ -288,6 +288,11 @@
        "type": "video",
        "title": "الاعداد اليومي ",
        "url": "uploads/1797450377944-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "جدول توزيع الأنشطة اليومية",
+       "url": "uploads/1797453911221-image.webp"
       }
      ]
     },
@@ -723,6 +728,11 @@
       },
       {
        "type": "image",
+       "title": "توزيع المشاريع",
+       "url": "uploads/1797453815027-image.webp"
+      },
+      {
+       "type": "image",
        "title": "المشاريع البيداغوجية - التوزيع السنوي",
        "url": "uploads/1797451725105--.webp"
       },
@@ -750,11 +760,6 @@
        "type": "image",
        "title": "مشروع  النبتة",
        "url": "uploads/1797452286826-image.webp"
-      },
-      {
-       "type": "image",
-       "title": "توزيع المشاريع",
-       "url": "uploads/1797453815027-image.webp"
       }
      ],
      "doorId": "door1"
