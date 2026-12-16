@@ -156,6 +156,11 @@
      "items": [
       {
        "type": "image",
+       "title": "مستويات التخطيط",
+       "url": "uploads/1797453322269-image.webp"
+      },
+      {
+       "type": "image",
        "title": "المشاريع البيداغوجية - التوزيع السنوي",
        "url": "uploads/1797451661808--.webp"
       },
@@ -233,11 +238,6 @@
        "type": "pdf",
        "title": "يوم",
        "url": "uploads/1797450801396-pdf.pdf"
-      },
-      {
-       "type": "image",
-       "title": "Capture d’écran 2026-12-16 à 8.56.41 PM",
-       "url": "uploads/1797451901226-Capturedecran2026-12-16a85641P.png"
       },
       {
        "type": "image",
