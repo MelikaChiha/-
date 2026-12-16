@@ -225,6 +225,11 @@
      "title": "دفتر اعداد الدروس",
      "items": [
       {
+       "type": "video",
+       "title": "الاعداد اليومي",
+       "url": "uploads/1797449511923-video.mp4"
+      },
+      {
        "type": "image",
        "title": "Capture d’écran 2026-12-14 à 9.02.10 PM",
        "url": "uploads/1797278590790-Capturedecran2026-12-14a90210P.png"
@@ -247,7 +252,12 @@
       {
        "type": "video",
        "title": "الاعداد اليومي",
-       "url": "uploads/1797449511923-video.mp4"
+       "url": "uploads/1797449524382-video.mp4"
+      },
+      {
+       "type": "video",
+       "title": "الاعداد اليومي",
+       "url": "uploads/1797449533559-video.mp4"
       }
      ]
     },
