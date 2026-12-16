@@ -156,6 +156,16 @@
      "items": [
       {
        "type": "image",
+       "title": "المشاريع البيداغوجية - التوزيع السنوي",
+       "url": "uploads/1797451661808--.webp"
+      },
+      {
+       "type": "image",
+       "title": "توزيعية المشاريع  على امتداد السنة",
+       "url": "uploads/1797451682187-image.webp"
+      },
+      {
+       "type": "image",
        "title": "Capture d’écran 2026-12-14 à 8.59.05 PM",
        "url": "uploads/1797278416446-Capturedecran2026-12-14a85905P.png"
       },
@@ -223,16 +233,6 @@
        "type": "pdf",
        "title": "يوم",
        "url": "uploads/1797450801396-pdf.pdf"
-      },
-      {
-       "type": "image",
-       "title": "المشاريع البيداغوجية - التوزيع السنوي",
-       "url": "uploads/1797451661808--.webp"
-      },
-      {
-       "type": "image",
-       "title": "توزيعية المشاريع  على امتداد السنة",
-       "url": "uploads/1797451682187-image.webp"
       }
      ]
     },
@@ -685,6 +685,16 @@
        "type": "pdf",
        "title": "الثلاثي الثاني",
        "url": "uploads/1797447608585-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "المشاريع البيداغوجية - التوزيع السنوي",
+       "url": "uploads/1797451725105--.webp"
+      },
+      {
+       "type": "image",
+       "title": "توزيعية المشاريع  على امتداد السنة",
+       "url": "uploads/1797451733769-image.webp"
       }
      ],
      "doorId": "door1"
