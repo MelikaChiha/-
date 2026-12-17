@@ -165,36 +165,6 @@
       },
       {
        "type": "image",
-       "title": "مجلة المجالات",
-       "url": "uploads/1797279649455-Capturedecran2026-12-14a92031P.png"
-      },
-      {
-       "type": "pdf",
-       "title": "الكفايات والمجالات",
-       "url": "uploads/1797278947009-pdf.pdf"
-      },
-      {
-       "type": "video",
-       "title": "الشمول",
-       "url": "uploads/1797282245686-video.mp4"
-      },
-      {
-       "type": "video",
-       "title": "المجال اللغوي والمقاربات المعتمدة",
-       "url": "uploads/1797322645711-video.mp4"
-      },
-      {
-       "type": "image",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797455429333-image.webp"
-      },
-      {
-       "type": "image",
-       "title": "المجالات والانشطة",
-       "url": "uploads/1797495837865-image.webp"
-      },
-      {
-       "type": "image",
        "title": "المجالات النمائية الفرعية",
        "url": "uploads/1797510324371-image.webp"
       },
@@ -217,6 +187,36 @@
        "type": "image",
        "title": "المجال النفسي الاجتماعي",
        "url": "uploads/1797510645746-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "الشمول",
+       "url": "uploads/1797282245686-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "مجلة المجالات",
+       "url": "uploads/1797279649455-Capturedecran2026-12-14a92031P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "الكفايات والمجالات",
+       "url": "uploads/1797278947009-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "المجال اللغوي والمقاربات المعتمدة",
+       "url": "uploads/1797322645711-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797455429333-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجالات والانشطة",
+       "url": "uploads/1797495837865-image.webp"
       }
      ],
      "remark": "-"
