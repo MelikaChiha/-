@@ -1087,13 +1087,13 @@
      "items": [
       {
        "type": "pdf",
-       "title": "المجال المعرفي",
-       "url": "uploads/1797269194407-10.pdf"
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269222621-10.pdf"
       },
       {
        "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797269222621-10.pdf"
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269194407-10.pdf"
       },
       {
        "type": "pdf",
@@ -1109,6 +1109,11 @@
        "type": "pdf",
        "title": "مجال النفسي الاجتماعي",
        "url": "uploads/1797272097163-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة علم بلادي",
+       "url": "https://www.youtube.com/watch?v=yW0qDoC273Y"
       }
      ],
      "doorId": "door3"
