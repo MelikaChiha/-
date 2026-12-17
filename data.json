@@ -1328,8 +1328,19 @@
      "remark": "-\n"
     },
     {
-     "title": "مواقع ",
-     "items": [],
+     "title": "روابط ",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "راوابط - المجال اللغوي",
+       "url": "uploads/1797534425979-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "روابط- النفسي الاجتماعي",
+       "url": "uploads/1797534435634-lghpr.pdf"
+      }
+     ],
      "remark": "-"
     }
    ]
