@@ -1180,7 +1180,7 @@
    "icon": "link",
    "sections": [
     {
-     "title": "وثائق رقمية",
+     "title": "الوثائق الرقمية",
      "items": [
       {
        "type": "pdf",
@@ -1255,6 +1255,16 @@
      "title": "مواقع ",
      "items": [],
      "remark": "-"
+    },
+    {
+     "title": "مراجع",
+     "items": [
+      {
+       "type": "image",
+       "title": "الاسس المرجعية ",
+       "url": "uploads/1797517098857-image.webp"
+      }
+     ]
     }
    ]
   },
