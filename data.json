@@ -158,6 +158,11 @@
      "items": [
       {
        "type": "image",
+       "title": "المجالات",
+       "url": "uploads/1797495830999-image.webp"
+      },
+      {
+       "type": "image",
        "title": "مجلة المجالات",
        "url": "uploads/1797279649455-Capturedecran2026-12-14a92031P.png"
       },
@@ -188,8 +193,8 @@
       },
       {
        "type": "image",
-       "title": "المجالات",
-       "url": "uploads/1797495630143-image.webp"
+       "title": "المجالات والانشطة",
+       "url": "uploads/1797495837865-image.webp"
       }
      ]
     },
