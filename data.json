@@ -1435,8 +1435,14 @@
      "remark": "-"
     },
     {
-     "title": "قسم جديد",
-     "items": []
+     "title": "مدرستي الجميلة",
+     "items": [
+      {
+       "type": "image",
+       "title": "مدرستي الجميلة",
+       "url": "uploads/1797536378451-image.jpg"
+      }
+     ]
     }
    ]
   }
