@@ -1191,7 +1191,28 @@
     },
     {
      "title": "مشروع آداب الطريق",
-     "items": [],
+     "items": [
+      {
+       "type": "image",
+       "title": "اداب الطريق ١",
+       "url": "uploads/1797497668717-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "اداب الطريق",
+       "url": "uploads/1797497675452-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "اداب الطريق ٢",
+       "url": "uploads/1797497683649-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "ختم مشروع اداب الطريق - الباطن",
+       "url": "uploads/1797497694368--.jpeg"
+      }
+     ],
      "remark": "-نماذج مولدة بالذكاء الاصطناعي"
     },
     {
