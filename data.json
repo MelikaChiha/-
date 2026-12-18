@@ -574,6 +574,11 @@
      "items": [
       {
        "type": "pdf",
+       "title": "خطاطة مشروع الأماكن من حولنا",
+       "url": "uploads/1797450714632-pdf.pdf"
+      },
+      {
+       "type": "pdf",
        "title": "المجال الحسي الحركي",
        "url": "uploads/1797268437339-elam6.pdf"
       },
@@ -646,11 +651,6 @@
        "type": "image",
        "title": "النبتة الاماكن من حولنا",
        "url": "uploads/1797417194843-image.webp"
-      },
-      {
-       "type": "pdf",
-       "title": "١",
-       "url": "uploads/1797450714632-pdf.pdf"
       },
       {
        "type": "pdf",
