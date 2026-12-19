@@ -1576,6 +1576,11 @@
      "title": "الأماكن من حولي",
      "items": [
       {
+       "type": "pdf",
+       "title": "الأماكن_من_حولنا",
+       "url": "uploads/1797678028865-__.pdf"
+      },
+      {
        "type": "image",
        "title": "أقفز نجو المدرسة",
        "url": "uploads/1797584324866-image.jpg"
