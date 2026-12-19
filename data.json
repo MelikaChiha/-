@@ -1581,6 +1581,11 @@
        "url": "uploads/1797678028865-__.pdf"
       },
       {
+       "type": "pdf",
+       "title": "رحلة إلى المستوصف",
+       "url": "uploads/1797677743279-pdf.pdf"
+      },
+      {
        "type": "image",
        "title": "أقفز نجو المدرسة",
        "url": "uploads/1797584324866-image.jpg"
@@ -1604,11 +1609,6 @@
        "type": "image",
        "title": "أقفز : قدم واحد",
        "url": "uploads/1797584372310-image.jpg"
-      },
-      {
-       "type": "pdf",
-       "title": "رحلة إلى المستوصف",
-       "url": "uploads/1797677743279-pdf.pdf"
       }
      ]
     },
