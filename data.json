@@ -1373,11 +1373,6 @@
        "url": "https://digipad.app/p/2056660/0d3be6bb084cf"
       },
       {
-       "type": "image",
-       "title": "أدلة الحقيبة",
-       "url": "uploads/1797800016143-image.png"
-      },
-      {
        "type": "pdf",
        "title": "دليل التخطيط والبرمجة",
        "url": "uploads/1797800486401-pdf.pdf"
@@ -1406,6 +1401,11 @@
        "type": "pdf",
        "title": "دليل تربية دامجة",
        "url": "uploads/1797800615055-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "أدلة الحقيبة",
+       "url": "uploads/1797800016143-image.png"
       }
      ],
      "remark": "-"
