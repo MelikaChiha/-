@@ -610,6 +610,17 @@
    "icon": "puzzle",
    "sections": [
     {
+     "title": "دليل الثلاثي الثاني",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي الثاني للسنة التحضيرية",
+       "url": "uploads/1798272741001-pdf.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
      "title": "المشروع 6: الأماكن من حولنا",
      "items": [
       {
@@ -1492,11 +1503,6 @@
       }
      ],
      "doorId": "door4"
-    },
-    {
-     "title": "قسم جديد",
-     "items": [],
-     "doorId": "door3"
     }
    ],
    "doors": [
