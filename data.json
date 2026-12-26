@@ -1028,6 +1028,11 @@
        "type": "image",
        "title": "مشروع  النبتة",
        "url": "uploads/1797452286826-image.webp"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي الثاني للسنة التحضيرية",
+       "url": "uploads/1798272675368-pdf.pdf"
       }
      ],
      "doorId": "door1",
@@ -1487,6 +1492,11 @@
       }
      ],
      "doorId": "door4"
+    },
+    {
+     "title": "قسم جديد",
+     "items": [],
+     "doorId": "door3"
     }
    ],
    "doors": [
