@@ -59,7 +59,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const COLORS=["#ff2e93","#ff6a13","#19c23c","#1e90ff","#9b3dff","#ffc400"],
 ICONS={star:"⭐",pencil:"✏️",heart:"❤️",book:"📚",handshake:"🤝",puzzle:"🧩",link:"🔗",music:"🎵"},
-TY={image:"🖼️",video:"🎬",pdf:"📄"};
+TY={image:"🖼️",video:"🎬",pdf:"📄",link:"🔗"};
 const DEF=()=>({site:{title:"الحقيبة البيداغوجية للسنة التحضيرية",tagline:"افتح حقيبتك واختر دفترك",adminUrl:"admin/"},notebooks:[{id:"nb"+Date.now(),title:"الدفتر الأول",color:COLORS[0],icon:"star",sections:[{title:"القسم الأول",items:[]}]}]});
 let cfg=JSON.parse(localStorage.getItem("cfg")||"{}"),D,sha=null,ni=0,si=0,di=0,dirty=false,busy=false;
 const say=(m,e)=>{const t=$("toast");t.textContent=m;t.className=e?"err":"";t.style.display="block";clearTimeout(say.t);say.t=setTimeout(()=>t.style.display="none",e?7000:3500)};
@@ -104,7 +104,7 @@ function draw(){
   ${s&&(!isProjects||s.doorId===(n.doors[di]?.id||"door1"))?`<div class="box"><h2>المحتوى في «${esc(s.title)}»</h2>
    <div class="row" style="display:block"><label for="sectionRemark">📌 الملاحظة المثبّتة — تظهر أسفل ملفات وصور هذا القسم</label><textarea id="sectionRemark" data-k="remark" rows="3" style="width:100%;min-height:86px" placeholder="اكتب تنبيهًا أو ملاحظة لهذا القسم…">${esc(s.remark||"")}</textarea><small>ستظهر دائمًا في أسفل صفحة القسم كقصاصة صفراء مثبتة بدبوس. اتركها فارغة لإظهار عبارة تذكير افتراضية.</small></div>
    <div class="drop" id="drop"><p>اسحب الصور أو الفيديوهات أو ملفات PDF إلى هنا، أو <input type="file" id="files" multiple accept="image/*,video/*,application/pdf"></p><small>تُصغَّر الصور تلقائيًا. اجعل الفيديو أقل من 25 ميغابايت تقريبًا، أو الصق رابط يوتيوب أدناه.</small></div>
-   <div class="row"><input type="url" dir="ltr" id="lnk" placeholder="…أو الصق رابطًا (يوتيوب، PDF، صورة)"><input dir="auto" id="lt" placeholder="العنوان"><select id="ltype"><option value="">تلقائي</option><option value="image">صورة</option><option value="video">فيديو</option><option value="pdf">PDF</option></select><button class="p" data-a="addlink">إضافة الرابط</button></div>
+   <div class="row"><input type="text" dir="ltr" id="lnk" placeholder="…أو الصق رابطًا (صفحة، يوتيوب، PDF، صورة)"><input dir="auto" id="lt" placeholder="العنوان"><select id="ltype"><option value="">تلقائي</option><option value="image">صورة</option><option value="video">فيديو</option><option value="pdf">PDF</option><option value="link">صفحة / رابط</option></select><button class="p" data-a="addlink">إضافة الرابط</button></div>
    ${s.items.length?`<div class="items">${s.items.map((it,i)=>`<div class="it">${it.type==="image"?`<img class="th" src="${esc(prev(it))}" alt="">`:`<span class="th">${TY[it.type]||"📄"}</span>`}<input dir="auto" data-k="it" data-i="${i}" value="${esc(it.title)}"><div class="row"><button data-a="itfirst" data-i="${i}" title="نقل إلى الأول">⇥</button><button data-a="itl" data-i="${i}" title="تقديم">▶</button><button data-a="itr" data-i="${i}" title="تأخير">◀</button><button class="d" data-a="delit" data-i="${i}">حذف</button></div></div>`).join("")}</div>`:"<p>لا يوجد محتوى بعد.</p>"}</div>`:""}`:"<p>أضف دفترًا للبدء.</p>"}</main></div>`;
   const dr=$("drop");if(dr){dr.ondragover=e=>{e.preventDefault();dr.classList.add("hot")};dr.ondragleave=()=>dr.classList.remove("hot");dr.ondrop=e=>{e.preventDefault();dr.classList.remove("hot");addFiles(e.dataTransfer.files)};$("files").onchange=e=>{addFiles(e.target.files);e.target.value=""}}
 }
