@@ -15,6 +15,11 @@
      "title": "التقديم",
      "items": [
       {
+       "type": "image",
+       "title": "الطفولة المبكرة",
+       "url": "uploads/1797494602451-image.webp"
+      },
+      {
        "type": "video",
        "title": "الطفولة_المبكرة_تونس؟",
        "url": "uploads/1797414949023-_______.mp4"
@@ -38,21 +43,32 @@
        "type": "video",
        "title": "الحقيبة البيداغوجي  للسنة التحضيرية",
        "url": "uploads/1797357618847-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "الطفولة المبكرة -تونس",
+       "url": "uploads/1797494767662--.png"
       }
-     ]
+     ],
+     "remark": "1. الأولوية الاستراتيجية للمرحلة: إفراد التربية قبل المدرسية بعناية استثنائية ضمن مخطط وزارة التربية القطاعي 2025-2035، تحقيقًا للإنصاف وتكافؤ الفرص وضمانًا للتعليم الجيد والشامل.\n2. تعزيز الشراكات: تضافر جهود وزارات التربية والأسرة والمرأة والطفولة وكبار السن والشؤون الدينية، بالشراكة مع اليونيسف، بهدف توسيع التغطية بالسنة التحضيرية وتحسين جودتها."
     },
     {
      "title": "الحقيبة البيداغوجية",
      "items": [
       {
        "type": "image",
-       "title": "الحقيبة_البيداغوجية_للسنة_التحضيرية",
-       "url": "uploads/1797276710017-___.png"
+       "title": "الحقيبة البيداغوجية",
+       "url": "uploads/1797494962058-image.png"
       },
       {
        "type": "video",
        "title": "الحقيبة البيداغوجية",
        "url": "uploads/1797277110457-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "الحقيبة البيداغوجية",
+       "url": "uploads/1797494953407-image.webp"
       },
       {
        "type": "video",
@@ -63,8 +79,19 @@
        "type": "pdf",
        "title": "حين_يبدأ_التخطيط_من_الطفل",
        "url": "uploads/1797357650650-____.pdf"
+      },
+      {
+       "type": "image",
+       "title": "الحقيبة_البيداغوجية_للسنة_التحضيرية",
+       "url": "uploads/1797276710017-___.png"
+      },
+      {
+       "type": "video",
+       "title": "الحقيبة البيداغوجية مكونات خصائص",
+       "url": "uploads/1797537835295-video.mp4"
       }
-     ]
+     ],
+     "remark": "1. إعداد مرجعية بيداغوجية شاملة لمرحلة الطفولة المبكرة.\n2. تطوير الممارسات البيداغوجية وتوحيدها.\n3. مراعاة الفروق الفردية والتربية الدامجة.\n4. اعتماد ست وحدات تكوينية تغطي مجالات النمو والتعلّم.\n5. توحيد عمليات التخطيط والبرمجة.\n6. إعداد بطاقات تخطيط سنوية لمجالات النمو والمشاريع البيداغوجية.\n7. ضمان التدرّج في المكتسبات النمائية.\n8. توحيد الرؤية بين مختلف المتدخلين التربويين.\n9. تطوير آليات المتابعة والتقييم."
     },
     {
      "title": "الاستقبال المطمئن",
@@ -104,7 +131,8 @@
        "title": "شنوة_سر_الاستقبال_المطمئن_في_التحضيري؟",
        "url": "uploads/1797288515335-_____.mp4"
       }
-     ]
+     ],
+     "remark": "-  الفترة الأولى من بداية السّنة الدراسية : أسبوعا شهر سبتمبر "
     },
     {
      "title": "الفضاءات",
@@ -128,6 +156,16 @@
        "type": "pdf",
        "title": "شبكة تقييم الفضاء  ",
        "url": "uploads/1797266890584-lespacepage80.pdf"
+      },
+      {
+       "type": "image",
+       "title": "تنظيم الفضاء",
+       "url": "uploads/1797518466289-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "تنظيم الفضاء",
+       "url": "uploads/1797518684572-image.webp"
       }
      ],
      "remark": "فضاء التجمع هو القلب النابض "
@@ -135,6 +173,41 @@
     {
      "title": "المجالات",
      "items": [
+      {
+       "type": "image",
+       "title": "المجالات",
+       "url": "uploads/1797495830999-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجالات النمائية الفرعية",
+       "url": "uploads/1797510324371-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجال الحسي الحركي",
+       "url": "uploads/1797510626138-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجال اللغوي",
+       "url": "uploads/1797510633221-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجال المعرفي",
+       "url": "uploads/1797510640901-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797510645746-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "الشمول",
+       "url": "uploads/1797282245686-video.mp4"
+      },
       {
        "type": "image",
        "title": "مجلة المجالات",
@@ -147,25 +220,97 @@
       },
       {
        "type": "video",
-       "title": "الشمول",
-       "url": "uploads/1797282245686-video.mp4"
-      },
-      {
-       "type": "video",
        "title": "المجال اللغوي والمقاربات المعتمدة",
        "url": "uploads/1797322645711-video.mp4"
       },
       {
        "type": "image",
-       "title": "التخطيط والاعداد",
-       "url": "uploads/1797327812343-image.jpg"
+       "title": "المجال النفسي الاجتماعي",
+       "url": "uploads/1797455429333-image.webp"
       },
       {
        "type": "image",
-       "title": "المجال النفسي الاجتماعي",
-       "url": "uploads/1797455429333-image.webp"
+       "title": "المجالات والانشطة",
+       "url": "uploads/1797495837865-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "النمو النفسي الاجتماعي",
+       "url": "uploads/1797513857083-_______.mp4"
+      },
+      {
+       "type": "video",
+       "title": "1797973267980-Untitleddesign1",
+       "url": "uploads/1798054532963-1797973267980-Untitleddesign1.mp4"
       }
-     ]
+     ],
+     "remark": "-"
+    },
+    {
+     "title": "التوظيف البيداغوجي",
+     "items": [
+      {
+       "type": "video",
+       "title": "التوظيف البيداغويجي؟",
+       "url": "uploads/1797322609896-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "المجالات والانشطة",
+       "url": "uploads/1797497026809-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "التوظيف_البيداغوجي__كيفاش_المدرس_يبني_شخصية_الطفل",
+       "url": "uploads/1797360423896-_______.mp4"
+      },
+      {
+       "type": "image",
+       "title": "التوظيف البيداغوجي",
+       "url": "uploads/1797360087317-Capturedecran2026-12-15a54333P.png"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة المسرحية",
+       "url": "uploads/1797452459564-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة الموسيقية",
+       "url": "uploads/1797452483018-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة اليدوية التشكيلية",
+       "url": "uploads/1797452538934-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة المسرحية",
+       "url": "uploads/1797451970650-Capturedecran2026-12-16a85901P.png"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة التشكيلية",
+       "url": "uploads/1797451986256-Capturedecran2026-12-16a85917P.png"
+      },
+      {
+       "type": "image",
+       "title": "الأنشطة الموسيقية",
+       "url": "uploads/1797451976935-Capturedecran2026-12-16a85909P.png"
+      },
+      {
+       "type": "video",
+       "title": "كيفاش_يخدم_التوظيف_البيداغوجي_للأنشطة_الفنية_مع_الصغار",
+       "url": "uploads/1797454982330-_______.mp4"
+      },
+      {
+       "type": "video",
+       "title": "كيفاش_يخدم_التوظيف_البيداغوجي_للأنشطة_الفنية_مع_الصغار",
+       "url": "uploads/1797455005458-_______.mp4"
+      }
+     ],
+     "remark": "- "
     },
     {
      "title": "التخطيط والاعداد",
@@ -242,8 +387,8 @@
       },
       {
        "type": "image",
-       "title": "التخطيط والاعداد",
-       "url": "uploads/1797327789874-image.jpg"
+       "title": "الاعداد والبرمجة",
+       "url": "uploads/1797505436472-image.webp"
       },
       {
        "type": "pdf",
@@ -259,12 +404,23 @@
        "type": "image",
        "title": "Capture d’écran 2026-12-16 à 9.05.39 PM",
        "url": "uploads/1797451933539-Capturedecran2026-12-16a90539P.png"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي الثاني للسنة التحضيرية",
+       "url": "uploads/1798272649722-pdf.pdf"
       }
-     ]
+     ],
+     "remark": "-تُستمدّ المعطيات المعتمدة في التخطيط والاعداد  ، بالرجوع إلى التّوزيعيّة الثلاثيّة للمكوّنات النمائيّة، وفق مجالات النموّ والمشاريع البيداغوجيّة المبرمجة، مع الاستئناس بخطّاطات العمل الأسبوعيّة الخاصّة بكلّ مجال من مجالات النموّ الأربعة."
     },
     {
      "title": "دفتر اعداد الدروس",
      "items": [
+      {
+       "type": "video",
+       "title": "دفتر إعداد الدروس",
+       "url": "uploads/1798053872469-AQMlhdo90gTflIUqkyA9h5Tebo24l4.mp4"
+      },
       {
        "type": "video",
        "title": "الاعداد اليومي",
@@ -272,13 +428,18 @@
       },
       {
        "type": "image",
-       "title": "جدول توزيع الأنشطة اليومية",
-       "url": "uploads/1797453911221-image.webp"
+       "title": "دفتر تحضيري فارغ",
+       "url": "uploads/1798571058190-image.webp"
       },
       {
        "type": "image",
-       "title": "Capture d’écran 2026-12-14 à 9.02.10 PM",
-       "url": "uploads/1797278590790-Capturedecran2026-12-14a90210P.png"
+       "title": "نموذج فارغ ليوم",
+       "url": "uploads/1798301324664-1f0e2f7e-24c5-48d4-93d9-efcc1b.jpeg"
+      },
+      {
+       "type": "image",
+       "title": "جدول توزيع الأنشطة اليومية",
+       "url": "uploads/1797453911221-image.webp"
       },
       {
        "type": "pdf",
@@ -299,13 +460,43 @@
        "type": "video",
        "title": "الاعداد اليومي ",
        "url": "uploads/1797450377944-video.mp4"
+      },
+      {
+       "type": "image",
+       "title": "الاعداد والبرمجة",
+       "url": "uploads/1797505481611-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "التنظيم اليومي",
+       "url": "uploads/1797506183586-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "نموذج  اليوم الأول / نهاري في عائلتي",
+       "url": "uploads/1797798484669-Capturedecran2026-12-20a92640P.png"
+      },
+      {
+       "type": "image",
+       "title": "نموذج اليوم السادس / الاماكن من حولنا",
+       "url": "uploads/1797886087492-Capturedecran2026-12-21a94500P.png"
+      },
+      {
+       "type": "image",
+       "title": "نموذج فارغ",
+       "url": "uploads/1798194993520-Capturedecran2026-12-25a113201.png"
       }
      ],
-     "remark": "*يجب ان يتضمن يوميا المجالات الأربعة. \n* لا نرمج نشاطين متتالين من نفس المجال\n* الوقت المخصص لكلّ نشاط من 20 -30 دق"
+     "remark": "*يجب ان يتضمن يوميا المجالات الأربعة. \n* لا نبرمج نشاطين متتالين من نفس المجال\n* الوقت المخصص لكلّ نشاط من 20 -30 دق\n* خانة الكفايات تكون مفتوحة  لأن الكفاية  تمسّ أكثر من نشاط "
     },
     {
      "title": "التربية الدامجة",
      "items": [
+      {
+       "type": "video",
+       "title": "التربية الدامجة",
+       "url": "uploads/1797675404978-video.mp4"
+      },
       {
        "type": "image",
        "title": "التربية الدامجة ",
@@ -340,8 +531,14 @@
        "type": "video",
        "title": "كيفاش_نستثمرو_فرط_الحركة_عند_الصغار؟",
        "url": "uploads/1797415750594-_____.mp4"
+      },
+      {
+       "type": "image",
+       "title": "الفروق الفردية",
+       "url": "uploads/1797516906738-image.webp"
       }
-     ]
+     ],
+     "remark": "-"
     },
     {
      "title": "التقييم",
@@ -400,72 +597,19 @@
        "type": "image",
        "title": "التفريق في التقييم",
        "url": "uploads/1797275316808-Capturedcran2026-12-14140732.png"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكات_المشاريع_السنة_التحضيرية",
+       "url": "uploads/1797549493957-___.pdf"
+      },
+      {
+       "type": "image",
+       "title": "سلم التقدير",
+       "url": "uploads/1797684234158-image.webp"
       }
-     ]
-    },
-    {
-     "title": "التوظيف البيداغوجي",
-     "items": [
-      {
-       "type": "video",
-       "title": "التوظيف البيداغويجي؟",
-       "url": "uploads/1797322609896-video.mp4"
-      },
-      {
-       "type": "video",
-       "title": "التوظيف_البيداغوجي__كيفاش_المدرس_يبني_شخصية_الطفل",
-       "url": "uploads/1797360423896-_______.mp4"
-      },
-      {
-       "type": "image",
-       "title": "التوظيف البيداغوجي",
-       "url": "uploads/1797360087317-Capturedecran2026-12-15a54333P.png"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة المسرحية",
-       "url": "uploads/1797452459564-image.webp"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة الموسيقية",
-       "url": "uploads/1797452483018-image.webp"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة اليدوية التشكيلية",
-       "url": "uploads/1797452538934-image.webp"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة المسرحية",
-       "url": "uploads/1797451970650-Capturedecran2026-12-16a85901P.png"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة التشكيلية",
-       "url": "uploads/1797451986256-Capturedecran2026-12-16a85917P.png"
-      },
-      {
-       "type": "image",
-       "title": "الأنشطة الموسيقية",
-       "url": "uploads/1797451976935-Capturedecran2026-12-16a85909P.png"
-      },
-      {
-       "type": "video",
-       "title": "كيفاش_يخدم_التوظيف_البيداغوجي_للأنشطة_الفنية_مع_الصغار",
-       "url": "uploads/1797454982330-_______.mp4"
-      },
-      {
-       "type": "video",
-       "title": "كيفاش_يخدم_التوظيف_البيداغوجي_للأنشطة_الفنية_مع_الصغار",
-       "url": "uploads/1797455005458-_______.mp4"
-      }
-     ]
-    },
-    {
-     "title": "قسم جديد",
-     "items": []
+     ],
+     "remark": "- تقييم مرن : ملاحظة - متابعة - تقييم مكوّنات نمائية"
     }
    ]
   },
@@ -476,8 +620,29 @@
    "icon": "puzzle",
    "sections": [
     {
+     "title": "دليل الثلاثي الثاني",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي الثاني للسنة التحضيرية",
+       "url": "uploads/1798272741001-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "محتوى دليل الثّلاثي الثاني ك عرض",
+       "url": "uploads/1798649271307----.pdf"
+      }
+     ],
+     "doorId": "door3"
+    },
+    {
      "title": "المشروع 6: الأماكن من حولنا",
      "items": [
+      {
+       "type": "pdf",
+       "title": "خطاطة مشروع الأماكن من حولنا",
+       "url": "uploads/1797450714632-pdf.pdf"
+      },
       {
        "type": "pdf",
        "title": "المجال الحسي الحركي",
@@ -555,11 +720,27 @@
       },
       {
        "type": "pdf",
-       "title": "١",
-       "url": "uploads/1797450714632-pdf.pdf"
+       "title": "خطاطة مشروع /دمج طيف التوحد",
+       "url": "uploads/1797504493400--.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "خطاطة عمل يومي ١-١ / دمج طيف التوحد",
+       "url": "uploads/1797504501583--.pdf"
+      },
+      {
+       "type": "image",
+       "title": "لعبة تفاعلية",
+       "url": "https://almaken.ai.studio/?fbclid=IwY2xjawWQ6KJleHRuA2FlbQIxMABwZG9mBWJyaWQRMTZrcVJPQjhMVWN3WU91Q1dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfFvm_GMO8FdZoczyDkIdv9pp3QBOD_YIGuKK_QLb9xK1dprLS3O8yeITliSs_aem_vWp2QWDNubNFk0BvixSViQ"
+      },
+      {
+       "type": "video",
+       "title": "آداب الأماكن العامة",
+       "url": "https://www.youtube.com/watch?v=8QyMvzotRCc"
       }
      ],
-     "doorId": "door3"
+     "doorId": "door3",
+     "remark": "-"
     },
     {
      "title": "المشروع 7: وسيلتي في التنقل",
@@ -613,6 +794,31 @@
        "type": "image",
        "title": "Capture d’écran 2026-12-15 à 11.21.03 PM",
        "url": "uploads/1797450515351-Capturedecran2026-12-15a112103.png"
+      },
+      {
+       "type": "video",
+       "title": "أنشودةوسائل النقل",
+       "url": "https://www.youtube.com/watch?v=zgRMNFLtoJc"
+      },
+      {
+       "type": "video",
+       "title": "قصة التنقل قديما",
+       "url": "https://www.youtube.com/watch?v=A_kXIVxNS6I"
+      },
+      {
+       "type": "video",
+       "title": "أغنية المواصلات",
+       "url": "https://www.youtube.com/watch?v=SBnsjQKmxNc"
+      },
+      {
+       "type": "video",
+       "title": "تعليم إشارات المرور",
+       "url": "https://www.youtube.com/watch?v=FFBBm5X1mO8"
+      },
+      {
+       "type": "video",
+       "title": "وسائل النقل مع الكلمات",
+       "url": "https://www.youtube.com/watch?v=zgRMNFLtoJc"
       }
      ],
      "doorId": "door3"
@@ -669,9 +875,20 @@
        "type": "image",
        "title": "ملحق النفسي الاج : انشودة",
        "url": "uploads/1797287987464-Capturedecran2026-12-14a113927.png"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة عائلتي - ١",
+       "url": "https://www.youtube.com/watch?v=zWfAoy-2NtE"
+      },
+      {
+       "type": "image",
+       "title": "نموذج لدفتر إعداد يومي",
+       "url": "uploads/1797799478025-Capturedecran2026-12-20a94349P.png"
       }
      ],
-     "doorId": "door2"
+     "doorId": "door2",
+     "remark": "-"
     },
     {
      "title": "المشروع 2: مدرستي الجميلة",
@@ -700,6 +917,21 @@
        "type": "pdf",
        "title": "الحسي الحركي",
        "url": "uploads/1797270240332-madrasatijamila.pdf"
+      },
+      {
+       "type": "video",
+       "title": "يا مدرستي ما أحلاك!",
+       "url": "https://www.youtube.com/watch?v=EdRg2D7W57c&t=143s"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة مدرستي بيتي الثاني",
+       "url": "https://www.youtube.com/watch?v=3s36mFMEvig"
+      },
+      {
+       "type": "video",
+       "title": "قصة صديق جديد ",
+       "url": "https://www.youtube.com/watch?v=4-tJcnE7QHw&t=11s"
       }
      ],
      "doorId": "door2"
@@ -731,6 +963,51 @@
        "type": "pdf",
        "title": "المجال الحسي الحركي",
        "url": "uploads/1797269817209-jismimas2ouliyati.pdf"
+      },
+      {
+       "type": "video",
+       "title": "نشيد غسيل  اليدين",
+       "url": "https://www.youtube.com/watch?v=yoSTo_-d56o"
+      },
+      {
+       "type": "video",
+       "title": "قصيد أغسل وجهي",
+       "url": "https://www.youtube.com/watch?v=eRlKjipl8B0"
+      },
+      {
+       "type": "video",
+       "title": "أغنية جسم الانسان",
+       "url": "https://www.youtube.com/watch?v=1nj4u3EdlrE"
+      },
+      {
+       "type": "video",
+       "title": "قصة جسمي ملكي",
+       "url": "https://www.youtube.com/shorts/BvMeM0rGB0M"
+      },
+      {
+       "type": "video",
+       "title": "قصة نظافتي الشخصية",
+       "url": "https://www.youtube.com/watch?v=impoklK-yeA"
+      },
+      {
+       "type": "video",
+       "title": "أغنية من أجل حياة شخصية",
+       "url": "https://www.youtube.com/watch?v=Uf11ILxe2Gw"
+      },
+      {
+       "type": "video",
+       "title": "قصة تنظيف الأسنان",
+       "url": "https://www.youtube.com/watch?v=97U44U3ujGg"
+      },
+      {
+       "type": "video",
+       "title": "الرياضة تمرّن جسمي",
+       "url": "https://www.youtube.com/watch?v=N5eEkT5Yk_U"
+      },
+      {
+       "type": "video",
+       "title": "قصّة بائعة الأمراض",
+       "url": "https://www.youtube.com/watch?v=RsdS12g7-nk"
       }
      ],
      "doorId": "door2"
@@ -738,6 +1015,11 @@
     {
      "title": "المشاريع",
      "items": [
+      {
+       "type": "image",
+       "title": "مشاربع السنة التحضيرية",
+       "url": "uploads/1797520670417-image.webp"
+      },
       {
        "type": "image",
        "title": "توزيع المشاريع",
@@ -755,7 +1037,7 @@
       },
       {
        "type": "pdf",
-       "title": "توزيع مكونات ثلاثي",
+       "title": "توزيع مكونات الثلاثي الأوّل",
        "url": "uploads/1797447593601-pdf.pdf"
       },
       {
@@ -772,13 +1054,29 @@
        "type": "image",
        "title": "مشروع  النبتة",
        "url": "uploads/1797452286826-image.webp"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل الثلاثي الثاني للسنة التحضيرية",
+       "url": "uploads/1798272675368-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "تكامل المجالات في  المشاريع",
+       "url": "uploads/1798626716860-AQMBSyoMCfrtlKih44tGZE6ndQV8BW.mp4"
       }
      ],
-     "doorId": "door1"
+     "doorId": "door1",
+     "remark": "-"
     },
     {
      "title": "المشروع 4: أريد أن أكون",
      "items": [
+      {
+       "type": "pdf",
+       "title": "مقترح خطاطة_مشروع_أريد_أن_أكون",
+       "url": "uploads/1797699257639-_____.pdf"
+      },
       {
        "type": "pdf",
        "title": "المجال الحسي الحركي ",
@@ -803,6 +1101,31 @@
        "type": "pdf",
        "title": "المجال النفسي الاجتماعي",
        "url": "uploads/1797271038027-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أناشيد المهن",
+       "url": "https://www.youtube.com/watch?v=7nugOzDZxMA"
+      },
+      {
+       "type": "video",
+       "title": "معلّمتي يا معلّمتي",
+       "url": "https://www.youtube.com/watch?v=qTuSFc73rNk"
+      },
+      {
+       "type": "video",
+       "title": "قصة معلّمتي بسمة",
+       "url": "https://www.youtube.com/watch?v=9byPumZzhOU"
+      },
+      {
+       "type": "video",
+       "title": "عمّي شرطيّ المرور",
+       "url": "https://www.youtube.com/watch?v=PyIxVl4tbgk"
+      },
+      {
+       "type": "video",
+       "title": "لكلّ منا مهنة",
+       "url": "https://www.youtube.com/watch?v=gZhPWiv7It0"
       }
      ],
      "doorId": "door2"
@@ -834,6 +1157,21 @@
        "type": "pdf",
        "title": "المجال اللغوي",
        "url": "uploads/1797271155725-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة طعام صحي",
+       "url": "https://www.youtube.com/watch?v=Fa3giR1vnIo"
+      },
+      {
+       "type": "video",
+       "title": "صحة الإنسان كنز",
+       "url": "https://www.youtube.com/watch?v=_7KOdy9aQm0"
+      },
+      {
+       "type": "video",
+       "title": "طعام صحيّ طعام ضار",
+       "url": "https://www.youtube.com/watch?v=Fa3giR1vnIo"
       }
      ],
      "doorId": "door2"
@@ -865,6 +1203,26 @@
        "type": "pdf",
        "title": "المجال النفسي الاجتماعي",
        "url": "uploads/1797271574423-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "نشيد الرفق بالحيوان",
+       "url": "https://www.youtube.com/watch?v=VcLB7n7Q8cM"
+      },
+      {
+       "type": "video",
+       "title": "جدو عندو ضيعة",
+       "url": "https://www.youtube.com/watch?v=Tub5t6SMX0A&list=RDTub5t6SMX0A&start_radio=1"
+      },
+      {
+       "type": "video",
+       "title": "حكاية الذئب والماعز",
+       "url": "https://www.youtube.com/watch?v=WovXbyC5Wuc"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة هناك هناك",
+       "url": "https://www.youtube.com/watch?v=TCETyZCfwOw"
       }
      ],
      "doorId": "door3"
@@ -896,6 +1254,16 @@
        "type": "pdf",
        "title": "المجال اللغوي",
        "url": "uploads/1797271975196-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أغنية لبسة أجدادي",
+       "url": "https://www.youtube.com/watch?v=sc-jcLCeZDE"
+      },
+      {
+       "type": "video",
+       "title": "ما أحلى اللبسة التقليديّة",
+       "url": "https://www.youtube.com/watch?v=4kJvXFv3XUs"
       }
      ],
      "doorId": "door3"
@@ -905,13 +1273,13 @@
      "items": [
       {
        "type": "pdf",
-       "title": "المجال المعرفي",
-       "url": "uploads/1797269194407-10.pdf"
+       "title": "التربية الدامجة",
+       "url": "uploads/1797269222621-10.pdf"
       },
       {
        "type": "pdf",
-       "title": "التربية الدامجة",
-       "url": "uploads/1797269222621-10.pdf"
+       "title": "المجال المعرفي",
+       "url": "uploads/1797269194407-10.pdf"
       },
       {
        "type": "pdf",
@@ -927,6 +1295,21 @@
        "type": "pdf",
        "title": "مجال النفسي الاجتماعي",
        "url": "uploads/1797272097163-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة علم بلادي",
+       "url": "https://www.youtube.com/watch?v=yW0qDoC273Y"
+      },
+      {
+       "type": "video",
+       "title": "تونس الخضراء",
+       "url": "https://www.youtube.com/watch?v=AEEqpsRVtUs&t=31s"
+      },
+      {
+       "type": "video",
+       "title": "بلادي",
+       "url": "https://www.youtube.com/watch?v=y1J7haiIKt8"
       }
      ],
      "doorId": "door3"
@@ -934,6 +1317,11 @@
     {
      "title": "المشروع 11: آداب الطريق خير رفيق",
      "items": [
+      {
+       "type": "pdf",
+       "title": "خطاطة مشروع آداب الطريق",
+       "url": "uploads/1797624831217-pdf.pdf"
+      },
       {
        "type": "pdf",
        "title": "المجال الحسي الحركي",
@@ -968,13 +1356,39 @@
        "type": "pdf",
        "title": "خطاطة عمل يومي 2",
        "url": "uploads/1797371363289-2.pdf"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة إشارات المرور",
+       "url": "https://www.youtube.com/watch?v=LxKSGBBZhUM"
+      },
+      {
+       "type": "image",
+       "title": "كلمات  نشيد الطريق",
+       "url": "uploads/1797626098111-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "نشيد المرور",
+       "url": "https://www.youtube.com/watch?v=Sdg1I8XPOOM"
+      },
+      {
+       "type": "video",
+       "title": "قصة الطريق",
+       "url": "https://www.youtube.com/watch?v=amHhZR2mUJQ"
       }
      ],
-     "doorId": "door4"
+     "doorId": "door4",
+     "remark": "-"
     },
     {
      "title": "المشروع 12: رحلة في بلادي",
      "items": [
+      {
+       "type": "pdf",
+       "title": "خطاطة مشروع رحلة في بلادي",
+       "url": "uploads/1797624916359-pdf.pdf"
+      },
       {
        "type": "pdf",
        "title": "التربية الدامجة",
@@ -999,6 +1413,16 @@
        "type": "pdf",
        "title": "المجال النفسي الاجتماعي",
        "url": "uploads/1797272308772-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة في بلادي يوم ١:١",
+       "url": "uploads/1797625273143-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة في بلادي يوم ١:٢",
+       "url": "uploads/1797625281987-pdf.pdf"
       }
      ],
      "doorId": "door4"
@@ -1006,6 +1430,11 @@
     {
      "title": "المشروع 13: رحلة في العالم",
      "items": [
+      {
+       "type": "pdf",
+       "title": "خطاطة مشروع رحلة في العالم",
+       "url": "uploads/1797624883409-pdf.pdf"
+      },
       {
        "type": "pdf",
        "title": "المجال المعرفي",
@@ -1030,6 +1459,26 @@
        "type": "pdf",
        "title": "المجال اللغوي",
        "url": "uploads/1797272400179-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة في العالم يوم ١:١",
+       "url": "uploads/1797624966307-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة في العالم يوم  ٢:١",
+       "url": "uploads/1797624980158-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "رحلة حول العالم",
+       "url": "https://www.youtube.com/watch?v=p3KLuabxjXU"
+      },
+      {
+       "type": "video",
+       "title": "أنشودة دعاء السفر",
+       "url": "https://www.youtube.com/watch?v=TeiUY-MB-tE&list=RDTeiUY-MB-tE&start_radio=1"
       }
      ],
      "doorId": "door4"
@@ -1061,6 +1510,16 @@
        "type": "pdf",
        "title": "المجال النفسي الاجتماعي",
        "url": "uploads/1797272493992-pdf.pdf"
+      },
+      {
+       "type": "video",
+       "title": "يا أبي انت حبيبي",
+       "url": "https://www.youtube.com/watch?v=CNb3yGOGJKE"
+      },
+      {
+       "type": "video",
+       "title": "سمر التلميذة المجتهدة",
+       "url": "https://www.youtube.com/watch?v=1n2yuERHXE8"
       }
      ],
      "doorId": "door4"
@@ -1092,7 +1551,7 @@
    "icon": "link",
    "sections": [
     {
-     "title": "وثائق رقمية",
+     "title": "الوثائق الرقمية",
      "items": [
       {
        "type": "pdf",
@@ -1101,7 +1560,7 @@
       },
       {
        "type": "pdf",
-       "title": "دليل الثلاثي",
+       "title": "دليل الثلاثي الأول",
        "url": "uploads/1797276401630-pdf.pdf"
       },
       {
@@ -1113,16 +1572,162 @@
        "type": "pdf",
        "title": "الحقيبة التجريبية",
        "url": "uploads/1797277917087-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل التخطيط والبرمجة",
+       "url": "uploads/1797800486401-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل المجال اللغوي",
+       "url": "uploads/1797800521469-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل  النفسي الاج",
+       "url": "uploads/1797800547149-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل الحس حركي",
+       "url": "uploads/1797800571788-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل المجال المعرفي",
+       "url": "uploads/1797800590481-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "دليل التربية دامجة",
+       "url": "uploads/1797800615055-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "أدلة الحقيبة",
+       "url": "uploads/1797800016143-image.png"
+      }
+     ],
+     "remark": "-"
+    },
+    {
+     "title": "مراجع",
+     "items": [
+      {
+       "type": "image",
+       "title": "الاسس المرجعية ",
+       "url": "uploads/1797517098857-image.webp"
+      },
+      {
+       "type": "video",
+       "title": "ركائز التعلم / دوهان",
+       "url": "https://www.youtube.com/watch?v=b9Ys6lfnIvo"
+      },
+      {
+       "type": "image",
+       "title": "التناسق الحس حركي",
+       "url": "uploads/1797542514754-image.webp"
+      },
+      {
+       "type": "pdf",
+       "title": "القصة واستثمارها : فاطمة ستهم",
+       "url": "uploads/1797521483647-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "لتقييم الإيجابي",
+       "url": "https://educationtn-my.sharepoint.com/personal/sondes_sbaii_education_tn/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsondes%5Fsbaii%5Feducation%5Ftn%2FDocuments%2F%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%20%D8%A7%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A&ga=1"
+      },
+      {
+       "type": "image",
+       "title": "التعلم المرح / فلندا",
+       "url": "https://wakelet.com/wake/ITEfnb3ao4ElYF71FscZ2"
+      },
+      {
+       "type": "image",
+       "title": "الوعي الفونولوجي",
+       "url": "https://wakelet.com/wake/1aiUbDVk9eLUFluFaHCQ_"
       }
      ]
     },
     {
-     "title": "مواقع ",
-     "items": []
+     "title": "استراتيجيات مساعدة",
+     "items": [
+      {
+       "type": "image",
+       "title": "سلة الكنوز",
+       "url": "uploads/1797514000883-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "ألعاب المرآة",
+       "url": "uploads/1797516936541-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "الألعاب الجماعية",
+       "url": "uploads/1797516949606-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "حلقات النقاش",
+       "url": "uploads/1797516963301-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "التعبير عن المشاعر",
+       "url": "uploads/1797516973837-image.webp"
+      },
+      {
+       "type": "image",
+       "title": "أثر اللعب",
+       "url": "uploads/1797516998676-image.webp"
+      }
+     ],
+     "remark": "-"
     },
     {
-     "title": "قسم جديد",
-     "items": []
+     "title": "أوامر توليد مشروع ",
+     "items": [],
+     "remark": "إليك سلسلة الأوامر الاحترافية (Prompts) الجاهزة للنسخ والاستخدام المباشر، مصمّمة لتعيد بناء أي مشروع تربوي جديد (قسم التحضيري - تونس) بنفس الدقة والمنهجية الرسمية من الصفر حتى توليد ملفات الـ Word القابلة للطباعة.\n\n---\n\n### المرحلة 1: بناء المخطط العام للمشروع (الأسبوعان 1 و 2)\n\nأرفق ملفات المرجع (دليل المربي، الكفايات/المكونات النمائية، دليل التربية الدامجة، ونموذج المخطط الرسمي) ثم اكتب هذا الأمر:\n\n**الأمر (Prompt 1):**\nبصفتك خبيراً في هندسة البرامج البيداغوجية لقسم التحضيري في تونس، ابنِ لي المخطط التفصيلي لمشروع **[اسم المشروع الجديد]** ضمن مدار **[اسم المدار]** في الفترة **[الأولى / الثانية / الثالثة]** على امتداد أسبوعين (**10 أيام عمل**: 5 أيام في الأسبوع الأول و5 أيام في الأسبوع الثاني).\nالتزم بالضوابط التالية بدقة:\n1. **المرجعية الرسمية:** استخرج المكونات النمائية ومهارات الحياة وقيم التربية على (المواطنة/البيئة/السلامة...) والوضعيات التنشيطية المقترحة حصراً من وثائق المنهج التونسي المرفقة، دون اختراع أهداف خارج الإطار الرسمي.\n2. **التكامل اليومي:** في كل يوم من الأيام العشرة، ادمج المجالات الأربعة (**الحسي الحركي، اللغوي، المعرفي، النفسي الاجتماعي**) مع تحديد التوظيف البيداغوجي (موسيقي، يدوي تشكيلي، مسرحي) وآليات التنشيط والوسائل والمحامل.\n3. **البعد الدامج:** أدرج خانة **التطويع البيداغوجي** فقط عند الضرورة (لتكييف الوضعيات لتلميذ يعاني من صعوبة في الكلام أو غيرها وفق دليل التربية الدامجة).\n4. **المخرج:** صدّر المخطط في ملف **Word (.docx)** جاهز للطباعة مطابق تماماً لهيكلة وألوان الملحق الرسمي.\n\n\n\n---\n\n### المرحلة 2: توليد خطاطات العمل اليومي موزّعة حسب التوقيت (10 خطاطات)\n\nبعد اعتماد مخطط المشروع في المرحلة الأولى، أرسل هذا الأمر في المحادثة نفسها لتوليد خطاطات العمل اليومي الكاملة:\n\n**الأمر (Prompt 2):**\nبناءً على مشروع **[اسم المشروع الجديد]** الذي أعددناه للتو، عمّر لي **خطاطات العمل اليومي الكاملة لجميع الأيام العشرة** (5 أيام للأسبوع الأول و5 أيام للأسبوع الثاني) في ملف **Word (.docx)** واحد، بحيث تكون كل خطاطة يومية في صفحة مستقلة ومطابقة حصراً لهيكلة وألوان **الملحق عدد 6 (نموذج خطاطة عمل يومي)**.\nالتزم بالضوابط التنظيمية والزمنية التالية بصرامة:\n1. **التوزيع الأسبوعي للزمن:**\n* **3 أيام بنظام 4 ساعات (08:00 - 12:00):** فترة استقبال قارّة (08:00-08:30 / 30 دق)، استراحة ولمجة (10:00-10:30 / 30 دق)، و**8 فترات تنشيطية** مدة كل نشاط منها **20 أو 30 دقيقة**.\n* **يومان بنظام 3 ساعات (08:00 - 11:00):** فترة استقبال قارّة (08:00-08:30 / 30 دق)، استراحة ولمجة (09:20-09:40 / 20 دق)، و**6 فترات تنشيطية** مدة كل نشاط منها **20 أو 30 دقيقة**.\n\n\n2. **قاعدة عدم التوالي:** يجب أن تحضر المجالات الأربعة في كل يوم، وأن تُرقّم الفترات زمنياً (`[ف1]` إلى `[ف8]` أو `[ف6]`) بحيث **لا يتوالى نشاطان من المجال نفسه أبداً** خلال اليوم.\n3. **التفصيل البيداغوجي:** املأ لكل مجال (الهدف من النشاط، التمشي البيداغوجي بخطوات إجرائية، آليات التنشيط، الوسائل والمحامل)، مع إدراج **التطويع البيداغوجي** في خانته الزرقاء عند الضرورة فقط.\n\n\n\n---\n\n### المرحلة 3: (اختياري) أوامر التعديل السريع على الملفات الناتجة\n\nإذا أردت لاحقاً تخصيص الملفات حسب واقع قسمك، استخدم أحد هذه الأوامر المختصرة:\n\nلتغيير نظام أيام العمل (4 ساعات / 3 ساعات):\n\n«أعد توزيع التوقيت في الخطاطات بحيث تكون أيام [الإثنين، الأربعاء، الخميس] بنظام 4 ساعات، ويومي [الثلاثاء، الجمعة] بنظام 3 ساعات، مع الحفاظ على قاعدة عدم توالي نشاطين من نفس المجال.»\n\n\n\nلتغيير حالة التلميذ المدمج في خانة التطويع البيداغوجي:\n\n«حدّث خانة التطويع البيداغوجي في جميع الأيام لتناسب تلميذاً لديه **[اضطراب طيف التوحد / ضعف بصري / صعوبة حركية]** بالاعتماد على دليل التربية الدامجة المرفق، وأعد توليد ملف الـ Word.»\n\n\n\nلتفصيل مذكرة نشاط واحد من الخطاطة:\n\n«استخرج لي بطاقة تنشيط مفصّلة (جذاذة) لوضعية **[اسم الوضعية]** من اليوم **[رقم اليوم]** تتضمن التهيئة، التمشي خطوة بخطوة، الأسئلة التوجيهية للمربي، ومؤشرات التقييم في ملف Word.»"
+    },
+    {
+     "title": "الذكاء الاصطناعي ",
+     "items": [
+      {
+       "type": "image",
+       "title": "الأماكن من حولنا / لعبة تفاعلية",
+       "url": "https://almaken.ai.studio/?fbclid=IwY2xjawWQ6KJleHRuA2FlbQIxMABwZG9mBWJyaWQRMTZrcVJPQjhMVWN3WU91Q1dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfFvm_GMO8FdZoczyDkIdv9pp3QBOD_YIGuKK_QLb9xK1dprLS3O8yeITliSs_aem_vWp2QWDNubNFk0BvixSViQ"
+      },
+      {
+       "type": "pdf",
+       "title": "الأماكن من حولنا/ صفاقس 2",
+       "url": "uploads/1797523935059-_____.pdf"
+      },
+      {
+       "type": "image",
+       "title": "الأماكن من حولنا. لعبة تفاعلية",
+       "url": "https://almaken.ai.studio/"
+      }
+     ],
+     "remark": "-\n"
+    },
+    {
+     "title": "روابط ",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "راوابط - المجال اللغوي",
+       "url": "uploads/1797534425979-pdf.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "روابط- النفسي الاجتماعي",
+       "url": "uploads/1797534435634-lghpr.pdf"
+      }
+     ],
+     "remark": "- روابط لأنشطة ووضعيات ملحقة "
     }
    ]
   },
@@ -1133,8 +1738,252 @@
    "icon": "music",
    "sections": [
     {
-     "title": "نماذج ",
-     "items": []
+     "title": "نماذج  ومقترحات ",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "شبكات تقييم مشاريع /18 مؤشر",
+       "url": "uploads/1797578244658-___.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "شبكات تقييم / 14 مؤشر",
+       "url": "uploads/1797578475682-___.pdf"
+      },
+      {
+       "type": "image",
+       "title": "Capture d’écran 2026-12-25 à 11.32.01 AM",
+       "url": "uploads/1798194970332-Capturedecran2026-12-25a113201.png"
+      },
+      {
+       "type": "image",
+       "title": "نموذج فارغ ليوم",
+       "url": "uploads/1798301403719-1f0e2f7e-24c5-48d4-93d9-efcc1b.jpeg"
+      }
+     ]
+    },
+    {
+     "title": "نهاري في عائلتي",
+     "items": [
+      {
+       "type": "image",
+       "title": "نهاري في عائلتي",
+       "url": "uploads/1797501748525-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "نهاري في عائلتي ١",
+       "url": "uploads/1797501755639-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "شجرة العائلة",
+       "url": "uploads/1797536109993-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أنشطة الليل والنهار",
+       "url": "uploads/1797536432295-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "نموذج اليوم الأول - اقتراح ١",
+       "url": "uploads/1797799499721-Capturedecran2026-12-20a94349P.png"
+      }
+     ]
+    },
+    {
+     "title": "جسمي مسؤوليتي",
+     "items": [
+      {
+       "type": "image",
+       "title": "جسمي مسؤوليتي",
+       "url": "uploads/1797501330087-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "جسمي مسؤوليتي ١",
+       "url": "uploads/1797501337939-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "جسمي مسؤوليتي ٢",
+       "url": "uploads/1797501348764-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "جسمي مسؤوليتي ٣",
+       "url": "uploads/1797501360072-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أحمي جسمي",
+       "url": "uploads/1797536407372-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أركب شكل الانسان",
+       "url": "uploads/1797536414345-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "جسمي ١",
+       "url": "uploads/1797536580919-image.jpg"
+      }
+     ],
+     "remark": "-"
+    },
+    {
+     "title": "مدرستي الجميلة",
+     "items": [
+      {
+       "type": "image",
+       "title": "مدرستي الجميلة",
+       "url": "uploads/1797536378451-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "مدرستي ١",
+       "url": "uploads/1797536596513-image.jpg"
+      }
+     ]
+    },
+    {
+     "title": "أريد ان اكون",
+     "items": [
+      {
+       "type": "image",
+       "title": "957153795_1666468164804286_8361273031823257574_n",
+       "url": "uploads/1798637532123-957153795_1666468164804286_836.jpg"
+      },
+      {
+       "type": "image",
+       "title": "960653406_1232605299436519_2515646832558110109_n",
+       "url": "uploads/1798637551189-960653406_1232605299436519_251.jpg"
+      }
+     ]
+    },
+    {
+     "title": "الأماكن من حولنا",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "الأماكن_من_حولنا",
+       "url": "uploads/1797678028865-__.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة إلى المستوصف",
+       "url": "uploads/1797677743279-pdf.pdf"
+      },
+      {
+       "type": "image",
+       "title": "أقفز نجو المدرسة",
+       "url": "uploads/1797584324866-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أرسم",
+       "url": "uploads/1797584337715-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أطوي",
+       "url": "uploads/1797584348402-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أركب",
+       "url": "uploads/1797584360002-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "أقفز : قدم واحد",
+       "url": "uploads/1797584372310-image.jpg"
+      },
+      {
+       "type": "pdf",
+       "title": "الأماكن_من_حولنا",
+       "url": "uploads/1797678052798-__.pdf"
+      },
+      {
+       "type": "pdf",
+       "title": "رحلة_إلى_المستوصف_الريفي_3",
+       "url": "uploads/1797710927628-____3.pdf"
+      },
+      {
+       "type": "image",
+       "title": "نموذج دفتر  اليوم السادس",
+       "url": "uploads/1797886140098-Capturedecran2026-12-21a94500P.png"
+      },
+      {
+       "type": "image",
+       "title": "الاماكن من حولنا",
+       "url": "uploads/1798635423713-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "الاماكن - المتتاليات",
+       "url": "uploads/1798635429369--.jpg"
+      }
+     ]
+    },
+    {
+     "title": "مشروع آداب الطريق",
+     "items": [
+      {
+       "type": "image",
+       "title": "اداب الطريق ١",
+       "url": "uploads/1797497668717-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "اداب الطريق",
+       "url": "uploads/1797497675452-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "اداب الطريق ٢",
+       "url": "uploads/1797497683649-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "ختم مشروع اداب الطريق - الباطن",
+       "url": "uploads/1797497694368--.jpeg"
+      }
+     ],
+     "remark": "-"
+    },
+    {
+     "title": "مشروع رحلة في بلادي",
+     "items": [
+      {
+       "type": "image",
+       "title": "زيارة متحف رقادة",
+       "url": "uploads/1797497649321-image.jpg"
+      },
+      {
+       "type": "image",
+       "title": "جولة في  البلاد العربي",
+       "url": "uploads/1797497734186-image.jpg"
+      }
+     ],
+     "remark": "-"
+    },
+    {
+     "title": "وسيلتي في التنقل",
+     "items": [
+      {
+       "type": "pdf",
+       "title": "وسيلتي_في_التنقل_ مجلة ستي سمية",
+       "url": "uploads/1797795724794-___.pdf"
+      },
+      {
+       "type": "image",
+       "title": "بدون عنوان",
+       "url": "file:///Users/doussa/Downloads/orca_share_media1798635075293_7544022290843937684.html"
+      }
+     ]
     }
    ]
   }
